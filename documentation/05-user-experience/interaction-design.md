@@ -56,9 +56,12 @@ The Character is ORIN (working name; pending clearance). Controls appear only wh
 
 | Control | Behaviour | Default |
 | --- | --- | --- |
-| Start / pause / mute | Stops or silences animation and speech | Paused and muted |
-| Text / voice, language | Output mode; English or Sinhala | Text; current page language |
-| Close / disclosure | Ends session, restores focus, explains AI nature | Always available |
+| Start / pause | Begins or pauses the conversation; speech stops immediately | Paused until started |
+| Mute / unmute | Audio off; captions and transcript remain | Muted |
+| Disable animation | Static pose; text and voice still available | Follows OS reduced-motion |
+| Text / voice | Output mode | Text |
+| Language | English or Sinhala | Current page language |
+| Close / disclosure | Ends the session, restores focus, explains the AI nature | Always available |
 
 It never auto-starts voice, covers critical content or impersonates a human; microphone access needs consent, and every spoken answer has a transcript.
 
@@ -105,7 +108,7 @@ It never auto-starts voice, covers critical content or impersonates a human; mic
 
 ## 11. Focus management
 
-Route changes move focus to the H1 or main landmark. Modals and the Character overlay trap focus while open and restore it on close. The 3D canvas is one tab stop, with controls reachable after it. Live regions announce mode, language and submission changes. No `tabindex` above 0.
+Route changes move focus to the H1 or main landmark. Modals and the Character overlay trap focus while open and restore it on close. The 3D canvas is not a tab stop while the DOM mirror is shown; "View in full 3D" enters it and Escape exits. Live regions announce mode, language and submission changes. No `tabindex` above 0.
 
 ## 12. Risks and open questions
 

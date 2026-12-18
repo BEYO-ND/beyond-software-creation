@@ -76,7 +76,7 @@ Eight journeys cover the primary entry paths. Emotion words are hypotheses, not 
 | Share contact | "Who gets this?" | Cautious | Contact step | Explain each field, link privacy | REQ-PRV-001 |
 | Review | "Did I get it right?" | Careful | Summary step | Edit before submit | REQ-UX-004 |
 | Submit | "Is it sent?" | Anxious | Turnstile, success page | Reference number + email copy | REQ-CRM-002 |
-| Follow up | "What now?" | Waiting | Status page, acknowledgement | Response window in both languages | REQ-INT-002 |
+| Follow up | "What now?" | Waiting | Status page, acknowledgement | Acknowledgement and next step in both languages (no response time promised until approved) | REQ-INT-002 |
 
 ## 9. J7 – Sinhala visitor
 

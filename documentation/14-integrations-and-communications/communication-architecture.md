@@ -62,7 +62,7 @@ never for a first cold contact.
 - English and Sinhala versions exist for every visitor-facing message.
 - The Visitor's stated language is used; if the Sinhala version is not ready, English is sent with a short note.
 - Sinhala is human-reviewed, never machine-translated as final content
-  ([translation conventions](../26-glossary-and-references/documentation-conventions.md)).
+  ([translation workflows](../17-internationalization/translation-workflows.md)).
 - Sinhala text is UTF-8, with correct `lang="si"` metadata in email and web.
 - Names and addresses are not transliterated without need.
 - Date, time and currency formats are locale-aware; times also show Asia/Colombo.

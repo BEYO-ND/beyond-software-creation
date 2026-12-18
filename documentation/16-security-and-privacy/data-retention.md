@@ -43,6 +43,7 @@ Every period below is a **proposal** pending owner confirmation and legal review
 | Backups – objects | S3 versioning / cross-region | 90 days non-current versions | Recovery |
 | CRM copies | External CRM | Mirror enquiry schedule; deletion propagated | Consistency |
 | Email / WhatsApp messages | Providers | Provider minimum; local records with enquiry | Provider terms |
+| Communication delivery metadata (status, error codes) | Providers / Postgres | 90 days `[OWNER INPUT REQUIRED]` | Troubleshooting and reporting; no message bodies |
 | Admin accounts | Postgres | Employment + 12 months, then anonymise | Accountability |
 | DSAR records | Postgres | 3 years after resolution | Proof of compliance |
 

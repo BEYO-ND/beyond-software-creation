@@ -104,7 +104,7 @@ connection, not only state it.
 
 ## 12. 3D experiences
 
-**Present in the Universe teaser (Phase 2), optional.** A static labelled poster renders first; the visitor chooses to load the interactive scene. Quality follows the T0–T3 tiers in the responsive behaviour document. T0, no WebGL, save-data or reduced motion receive the poster plus a DOM node list linking to Engineering, Ecosystem and Industries. The canvas is one tab stop, has an accessible name and instructions, and never contains information absent from the DOM. "Exit to standard view" is always visible; loading never blocks the H1 or CTA.
+**Present in the Universe teaser (Phase 2), optional.** A static labelled poster renders first; the visitor chooses to load the interactive scene. Quality follows the low–ultra tiers in the responsive behaviour document. The no-3D fallback, no WebGL, save-data or reduced motion receive the poster plus a DOM node list linking to Engineering, Ecosystem and Industries. The canvas is one tab stop, has an accessible name and instructions, and never contains information absent from the DOM. "Exit to standard view" is always visible; loading never blocks the H1 or CTA.
 
 ## 13. Character interactions
 

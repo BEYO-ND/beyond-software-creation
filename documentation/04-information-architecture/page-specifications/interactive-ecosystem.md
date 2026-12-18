@@ -86,7 +86,7 @@ Breadcrumb Home / Ecosystem. The page is reachable from Home, Engineering and th
 
 ## 12. 3D experiences
 
-**Primary immersive experience, Phase 2.** The scene visualises divisions, capabilities and industries as a navigable graph. Requirements: WebGL2 baseline with WebGPU progressive enhancement; quality tiers T0–T3; T0 shows a static labelled poster and the HTML map; click-to-load only, never on page load; an honest asset size/time hint; progressive loading with a cancellable state; reduced motion gives a still scene with the same nodes; every node and relationship exists in the DOM; the canvas has an accessible name, description and instructions; exit is always visible. Performance budget is owned by the 3D documentation and enforced in CI.
+**Primary immersive experience, Phase 2.** The scene visualises divisions, capabilities and industries as a navigable graph. Requirements: WebGL2 baseline with WebGPU progressive enhancement; quality tiers low–ultra; the no-3D fallback shows a static labelled poster and the HTML map; click-to-load only, never on page load; an honest asset size/time hint; progressive loading with a cancellable state; reduced motion gives a still scene with the same nodes; every node and relationship exists in the DOM; the canvas has an accessible name, description and instructions; exit is always visible. Performance budget is owned by the 3D documentation and enforced in CI.
 
 ## 13. Character interactions
 

@@ -104,7 +104,7 @@ Footer is global.
 
 ## 12. 3D experiences
 
-**Overview: optional Capability Universe entry (Phase 2).** Static poster + DOM list first; click-to-load canvas with quality tiers T0–T3, keyboard controls, reduced-motion still, visible exit and the same links in the DOM. The HTML map carries the full meaning. **Division: none** – a 3D node view adds cost without new information; revisit only with research evidence.
+**Overview: optional Capability Universe entry (Phase 2).** Static poster + DOM list first; click-to-load canvas with low–ultra quality tiers, keyboard controls, reduced-motion still, visible exit and the same links in the DOM. The HTML map carries the full meaning. **Division: none** – a 3D node view adds cost without new information; revisit only with research evidence.
 
 ## 13. Character interactions
 

@@ -35,7 +35,7 @@ Notes: 360 px is the design and test baseline, not a hard minimum; 320 px must r
 
 ## 5. Typography scaling
 - Fluid type with `clamp()` between the minimum (360 px) and maximum (≥1280 px) values in [design tokens](design-tokens.md).
-- Body text never below 16 px on mobile; Sinhala body 17–18 px at small widths.
+- Body text never below 16 px on mobile; Sinhala body 16 px minimum, 18 px preferred for long reading.
 - Display type reduces to its minimum at 360 px; no display size below `heading-lg` for page titles.
 - Long Sinhala headings wrap naturally first; `overflow-wrap: anywhere` is a last resort.
 - Line length is capped by `--measure-*`, not by the viewport.
@@ -64,12 +64,13 @@ Notes: 360 px is the design and test baseline, not a hard minimum; 320 px must r
 - No gesture is required: swipe, pinch and drag are always optional enhancements.
 
 ## 8. 3D quality tiers
-| Tier | Detection | Scene behaviour |
+| Level | Detection | Scene behaviour |
 | --- | --- | --- |
-| T0 – No 3D | No WebGL2, reduced motion, save-data, very low memory | Static labelled image + DOM node list |
-| T1 – Low | Small phone, low DPR, older GPU | Low LOD, 512–1024 px textures, 30 fps, simple lighting |
-| T2 – Medium | Typical phone or tablet | Medium LOD, 1024 px textures, 30–60 fps, reduced effects |
-| T3 – High | Desktop with capable GPU | Full LOD, 2048 px textures, post-processing within budget |
+| Fallback (no 3D) | No WebGL2, reduced motion, save-data, very low memory | Static labelled image + DOM node list |
+| `low` | Small phone, low DPR, older GPU | Low LOD, 512–1024 px textures, 30 fps, simple lighting |
+| `medium` | Typical phone or tablet | Medium LOD, 1024 px textures, 30–60 fps, reduced effects |
+| `high` | Desktop with capable GPU | Full LOD, 2048 px textures, post-processing within budget |
+| `ultra` | High-end desktop with measured headroom | Maximum LOD and effects within the ultra budget |
 
 3D never loads automatically on mobile; "Explore in 3D" shows an honest size and time hint. Touch drags do not fight page scroll unless the visitor has entered an explicit interaction state.
 

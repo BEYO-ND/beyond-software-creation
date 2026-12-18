@@ -46,12 +46,13 @@ present, only reordered.
 
 ## 5. 3D adaptation
 
-| Tier | Signal | Scene behaviour |
+| Level | Signal | Scene behaviour |
 | --- | --- | --- |
-| T0 – No 3D | No WebGL2, reduced motion, save-data, low memory | Static labelled image + DOM node list |
-| T1 – Low | Small phone, low DPR, older GPU | Low-poly LOD, 512–1024 textures, 30 fps, simple lighting |
-| T2 – Medium | Typical phone/tablet | Medium LOD, 1024 textures, 30–60 fps, reduced effects |
-| T3 – High | Desktop with capable GPU | Full LOD, 2048 textures, post-processing within budget |
+| Fallback (no 3D) | No WebGL2, reduced motion, save-data, low memory | Static labelled image + DOM node list |
+| `low` | Small phone, low DPR, older GPU | Low-poly LOD, 512–1024 textures, 30 fps, simple lighting |
+| `medium` | Typical phone/tablet | Medium LOD, 1024 textures, 30–60 fps, reduced effects |
+| `high` | Desktop with capable GPU | Full LOD, 2048 textures, post-processing within budget |
+| `ultra` | High-end desktop with measured headroom | Maximum LOD and effects within the ultra budget |
 
 - 3D never loads automatically on mobile; a visible "Explore in 3D" action
   shows an honest size/time hint.

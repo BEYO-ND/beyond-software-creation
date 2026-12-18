@@ -133,10 +133,11 @@ geometry alone.
 
 | Tier | Conditions | Experience |
 | --- | --- | --- |
-| T0 | No WebGL, save-data, very low memory, reduced motion | Labelled poster and DOM map |
-| T1 | Low-end mobile | Simplified layout, limited effects, low DPR |
-| T2 | Mid-tier mobile and laptop | Standard nodes, adaptive DPR |
-| T3 | Capable desktop | Full materials and effects |
+| Fallback (no 3D) | No WebGL, save-data, very low memory, reduced motion | Labelled poster and DOM map |
+| `low` | Low-end mobile | Simplified layout, limited effects, low DPR |
+| `medium` | Mid-tier mobile and laptop | Standard nodes, adaptive DPR |
+| `high` | Capable desktop | Full materials and effects |
+| `ultra` | High-end desktop with measured headroom | Full materials and effects within the ultra budget |
 
 Tier selection considers WebGL2 support, device memory, save-data, reduced
 motion and measured FPS. The canvas is click-to-load with an honest size hint.

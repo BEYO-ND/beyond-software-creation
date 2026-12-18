@@ -34,7 +34,7 @@ Covers personal data processed through the public website, enquiry and AI featur
 | Analytics events | Plausible | Aggregate traffic and journeys | No (aggregate, cookieless) | 24 months aggregate |
 | Communication records | Email/WhatsApp/SMS | Follow up an enquiry | Yes | With enquiry |
 | Admin account data | Staff management | Access control | Yes (staff) | Employment + 12 months |
-| Audit log | Security | Accountability | Yes (actor) | 12 months online, archive as needed |
+| Audit log | Security | Accountability | Yes (actor) | 2 years online, 7 years archive (see [audit logging](../12-cms-and-administration/audit-logging.md)) |
 
 ## 5. Purposes and lawful basis (to validate)
 

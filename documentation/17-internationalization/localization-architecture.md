@@ -41,7 +41,7 @@ Covers the public website runtime and CMS content model. SEO per language is spe
 ## 7. Plural rules
 
 - English uses standard plural rules.
-- Sinhala has a single plural form that covers both singular and plural forms (Sinhala does not distinguish grammatical number); see the wording guidance in `17-internationalization/sinhala-content-guidelines.md`.
+- Sinhala is `other`-only in CLDR plural rules, so ICU messages need a single plural form. Sinhala nouns can still express plurality (for example through suffixes or quantifiers), so translators should phrase counts naturally rather than copy English plural logic. See the wording guidance in [Sinhala content guidelines](sinhala-content-guidelines.md).
 
 ## 8. Language metadata
 
@@ -59,12 +59,12 @@ Covers the public website runtime and CMS content model. SEO per language is spe
 - [ ] Sinhala routes under `/si/`.
 - [ ] Typed message keys exist for all UI strings.
 - [ ] Missing Sinhala shows English with a notice.
+- [ ] Locale pages are cached at the edge.
 
 ## 11. Related documentation
 
-- `17-internationalization/language-strategy.md`
-- `17-internationalization/translation-workflows.md`
+- [Language strategy](language-strategy.md)
+- [Translation workflows](translation-workflows.md)
 - [ADR-011: Internationalization](../15-technical-architecture/architecture-decision-records/ADR-011-i18n.md)
 - [Content models](../12-cms-and-administration/content-models.md)
 - [Typography](../02-brand-identity/typography.md)
-- [ ] Locale pages are cached at the edge.

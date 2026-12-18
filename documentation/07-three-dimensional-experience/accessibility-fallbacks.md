@@ -50,6 +50,12 @@ screen readers (use visually-hidden or an explicit toggle pattern), and stays in
 the accessibility tree when the canvas is present. Duplicate content is
 prevented with `aria-hidden` on the canvas wrapper, not by hiding the mirror.
 
+**Focus rule.** While the canvas wrapper is `aria-hidden="true"`, it contains no
+focusable elements (`tabindex="-1"` or `inert`). The "View in full 3D" button is
+the only entry point. After activation the canvas becomes an interactive region
+with an accessible name and instructions; `Esc` exits and returns focus to the
+button.
+
 ## 6. Screen-Reader Bridge
 
 | Event | Announcement |
@@ -67,10 +73,12 @@ Rapid camera movements announce nothing.
 
 ## 7. Keyboard Alternative
 
-- `Tab` reaches the canvas container once; subsequent `Tab` moves through the
-  mirror controls, not hidden 3D objects.
-- Arrow keys orbit only while the canvas has focus; `Esc` releases.
-- `Enter`/`Space` select; `Esc` closes panels then exits.
+- By default `Tab` moves through the mirror controls; the canvas is not a tab
+  stop while it is `aria-hidden`.
+- The "View in full 3D" button enters the interactive canvas region with
+  instructions; `Esc` exits and returns focus to the button.
+- Arrow keys orbit only in interactive 3D mode; `Enter`/`Space` select; `Esc`
+  closes panels then exits.
 - A visible focus ring is always present.
 - A "Skip 3D" link appears first in the canvas region.
 
@@ -124,13 +132,13 @@ Rapid camera movements announce nothing.
 | --- | --- | --- |
 | Mirror drifts from scene content | Wrong information | Generated from the same config |
 | Announcement overload | Unusable with reader | Debounce, single polite region |
-| Canvas swallows focus | Keyboard trap | Container focus only, Esc releases |
+| Canvas swallows focus | Keyboard trap | Canvas not tabbable while `aria-hidden`; Esc exits 3D mode |
 | Reduced motion forgotten in shaders | Discomfort | Central motion state, audit |
 
 ## 14. Acceptance Criteria
 
 - [ ] All content and actions are available with 3D disabled.
-- [ ] Canvas container is focusable once, not a trap.
+- [ ] Canvas wrapper is not focusable while `aria-hidden`; 3D entry and exit are keyboard operable.
 - [ ] Screen-reader announcements cover ready, focus, select, fallback, error.
 - [ ] Reduced motion removes all non-essential animation.
 - [ ] Every audio element has captions and a transcript.

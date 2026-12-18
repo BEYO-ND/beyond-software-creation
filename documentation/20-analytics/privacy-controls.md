@@ -25,8 +25,10 @@ and [data retention](../16-security-and-privacy/data-retention.md) policies.
   [ADR-009](../15-technical-architecture/architecture-decision-records/ADR-009-analytics.md))
   sets no cookies.
 - The analytics script is proxied first-party through our domain.
-- No consent banner is required for essential anonymous analytics; the
-  privacy notice discloses analytics instead.
+- No consent banner is planned for cookieless anonymous analytics; the
+  privacy notice discloses analytics instead. This position is re-validated
+  with counsel and must change if any non-essential cookie or identifier is
+  introduced.
 
 ## 4. No cross-site tracking and no fingerprinting
 

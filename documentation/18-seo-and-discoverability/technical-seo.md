@@ -44,7 +44,7 @@ Covers technical SEO for all public pages in English and Sinhala. Multilingual h
 ## 8. Structured data
 
 - JSON-LD only (no RDFa, no microdata); vocabulary and usage in `18-seo-and-discoverability/structured-data.md`.
-- Required vocabulary: WebPage, Organization, Article, Product, FAQ, BreadcrumbList, TechApplication (see `18-seo-and-discoverability/structured-data.md`).
+- Required vocabulary: WebPage, Organization, Article, Product, FAQPage, BreadcrumbList, WebApplication (see [structured data](structured-data.md)).
 
 ## 9. Crawl budget
 

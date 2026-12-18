@@ -154,7 +154,7 @@ Findings are therefore provisional and are refreshed quarterly per the
 ## 11. Source register
 
 Every source is recorded in
-`documentation/26-glossary-and-references/research-sources.md` (planned) with
+[research sources](../26-glossary-and-references/research-sources.md) with
 URL, access date, category, screenshot reference, reviewer and one-line
 observation. Sources without a date are treated as unverified. No private or
 scraped data is used; only public pages accessed normally.

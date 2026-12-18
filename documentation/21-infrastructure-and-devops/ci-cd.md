@@ -27,8 +27,8 @@ Covers the pipeline for all environments. Deployment mechanics are in
 | Typecheck | Pull request | Yes |
 | Unit/component tests | Pull request | Yes |
 | Build | Pull request | Yes |
-| Security scans | Pull request | Recommended |
-| E2E against preview | Pull request | Recommended |
+| Security scans | Pull request | Yes – Critical/High findings block |
+| E2E against preview | Pull request | Recommended; required before release |
 | IaC plan/apply | Staging and production | Manual gate |
 | Container build and push to ECR | Every merge to main | Yes |
 | Deploy staging | After required checks | Manual gate |

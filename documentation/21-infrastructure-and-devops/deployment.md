@@ -39,7 +39,7 @@ topology is in [Infrastructure architecture](infrastructure-architecture.md).
 - Blue/green: a full new deployment is prepared and switched over only
   when health checks pass; the previous deployment remains until cut
   over is verified.
-- Database migrations are applied before new tasks receive traffic.
+- Migrations run as a separate step before traffic shift, using expand/contract so old and new tasks stay compatible during the rollout.
 
 ## 6. Rollback criteria
 
@@ -71,7 +71,7 @@ topology is in [Infrastructure architecture](infrastructure-architecture.md).
 | ID | Risk | Mitigation |
 | --- | --- | --- |
 | R-INFRA-01 | Bad release takes down production | Health checks and blue/green cutover |
-| R-INFRA-02 | Migrations break old tasks | Expand/contract migrations with expand/contract pattern |
+| R-INFRA-02 | Migrations break old tasks | Expand/contract migrations, tested on staging |
 
 ## 11. Acceptance criteria
 

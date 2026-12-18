@@ -24,8 +24,8 @@ Covers the vocabulary listed here and validation. Technical SEO mechanics are in
 | Article | An article, blog post or report with headline, author, date |
 | Product | A product with offers, price or availability |
 | BreadcrumbList | Navigational trail for a page |
-| FAQ | Frequently asked questions about a page |
-| TechApplication | A software or technical application |
+| FAQPage | A page whose main content is frequently asked questions (only when the questions are visible) |
+| WebApplication | A web-based software application |
 | SoftwareApplication | A software application with offers or download |
 | Dataset | A dataset with schema and value |
 
@@ -59,6 +59,8 @@ Example BreadcrumbList:
 - Emit JSON-LD; do not mix RDFa or microdata.
 - Never emit a structured data type with false claims (no invented results, certifications or statistics).
 - Product, Article and Dataset types must reflect reviewed, phase-statused content.
+- Product structured data must never invent offers, prices or availability; if none exist, describe the product without an `offers` block.
+- FAQPage is emitted only when the questions and answers are visible on the page.
 - All values must match the actual page content.
 
 ## 6. Validation

@@ -20,10 +20,10 @@ test specifications live in the level documents in this directory.
 
 | Level | Proportion | Tooling | Environment |
 | --- | --- | --- | --- |
-| Unit | Most (e.g. 70%) | Vitest, Node runtime | Node |
+| Unit | Most (e.g. 60%) | Vitest, Node runtime | Node |
 | Component | Medium (e.g. 20%) | Vitest + React Testing Library, jsdom | Node/jsdom |
-| Integration | Medium (e.g. 10%) | Vitest, service-level, contract tests | Node with test database |
-| E2E | Few (e.g. 10%) | Playwright | Browser (staging) |
+| Integration | Medium (e.g. 15%) | Vitest, service-level, contract tests | Node with test database |
+| E2E | Few (e.g. 5%) | Playwright | Browser (staging) |
 | Specialist gates | Parallel to pyramid | axe, Lighthouse CI, k6, ZAP/Burp, Langfuse, scripted voice | CI/staging |
 
 Total pyramid shape: many cheap unit and component tests, few expensive

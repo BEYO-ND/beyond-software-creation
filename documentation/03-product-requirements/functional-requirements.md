@@ -51,7 +51,7 @@ Covers visitor-facing behaviour and the CMS/admin functions the public site depe
 | AI experiences | FR-022 | Generated assessments, concepts and estimates are labelled **Preliminary** until an authorised engineer reviews them. | Must | AC-04 |
 | AI experiences | FR-023 | Every AI experience has a non-AI equivalent path and a visible stop/cancel control. | Must | AC-04 |
 | Character | FR-024 | The Character is never loaded or started automatically; a labelled launcher is the only entry. | Must | AC-05 |
-| Character | FR-025 | Controls expose start/pause, mute, text/voice, language, close and disclosure at all times while active. | Must | AC-05 |
+| Character | FR-025 | Controls expose start/pause, mute, disable animation, text/voice, language, close and disclosure at all times while active. | Must | AC-05 |
 | Character | FR-026 | Every spoken answer has an on-screen transcript, and microphone use requires separate consent. | Must | AC-05 |
 | Character | FR-027 | The Character discloses that it is an AI and never impersonates a human; animation can be disabled independently of voice. | Must | AC-05 |
 | Enquiry | FR-028 | A progressive multi-step enquiry captures contact details, need, context and consent, with progress shown. | Must | AC-02 |
@@ -67,7 +67,7 @@ Covers visitor-facing behaviour and the CMS/admin functions the public site depe
 | i18n | FR-038 | English is served at `/` and Sinhala at `/si/` with reciprocal `hreflang` and correct `lang` attributes. | Must | AC-06 |
 | i18n | FR-039 | The language switch preserves the current page where a translation exists and explains when it does not. | Must | AC-06 |
 | i18n | FR-040 | Machine-translated text is never published as final; a human review step is enforced in the CMS. | Must | AC-06 |
-| Search | FR-041 | Site search covers pages, industries, products and research and respects the active language. | Must | AC-01 |
+| Search | FR-041 | Site search covers pages, industries, products and research and respects the active language. | Should | AC-01 |
 | Search | FR-042 | Search has designed empty, loading and error states with suggested content. | Should | AC-01 |
 | Analytics | FR-043 | Analytics is aggregate and cookieless by default; no cross-site profiles are created. | Must | AC-02 |
 | Analytics | FR-044 | Funnel and journey events follow the event taxonomy and never contain personal data. | Must | AC-02 |

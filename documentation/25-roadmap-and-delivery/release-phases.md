@@ -38,13 +38,14 @@ and the mapping to scope levels. Complements the narrative in the
 - Contact, structured enquiry, secure upload, reference status.
 - Privacy, Terms, Security, Accessibility.
 - Language: English + Sinhala.
-- Search (basic), 404/500.
+- 404/500.
 - CMS, RBAC, audit logs, media.
 - Analytics, SEO, performance, accessibility baselines.
 - Portal entry point.
 
 **Included (Should, if capacity):**
 
+- Basic site search.
 - Consultation scheduling.
 - Publication listing.
 - Business assessment (non-AI questionnaire).

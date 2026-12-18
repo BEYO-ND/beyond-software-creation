@@ -51,7 +51,7 @@ All statuses are **Planned** because no implementation exists. Portfolio items a
 | FEAT-018 | CMS editorial platform | Payload content types, media, SEO metadata and redirects. | L1 | 1 | Must | FEAT-019 | Planned | ARCH |
 | FEAT-019 | RBAC and audit | Roles, permissions and append-only audit logging. | L1 | 1 | Must | FEAT-018 | Planned | FR-036 |
 | FEAT-020 | English/Sinhala localisation | Locale routing, messages, CMS localisation and equivalence tracking. | L1 | 1 | Must | FEAT-018 | Planned | FR-038 |
-| FEAT-021 | Search | Language-aware search across pages, industries, products and research. | L1 | 1 | Must | FEAT-018 | Planned | FR-041 |
+| FEAT-021 | Search | Language-aware search across pages, industries, products and research. | L1 | 1 | Should | FEAT-018 | Planned | FR-041 |
 | FEAT-022 | SEO and structured data | Metadata, canonicals, `hreflang`, sitemaps and schema. | L1 | 1 | Must | FEAT-020 | Planned | NFR |
 | FEAT-023 | Privacy-first analytics | Aggregate, cookieless traffic and journey events. | L1 | 1 | Must | FEAT-024 | Planned | NFR |
 | FEAT-024 | Consent management | Granular consent for AI, voice and any non-essential processing. | L1 | 1 | Must | FEAT-001 | Planned | FR-020 |

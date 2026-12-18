@@ -33,7 +33,7 @@ Covers the public site, the CMS admin surface and the supporting runtimes. It ex
 | Performance | NFR-005 | Initial route JavaScript ≤ 200 kB gzipped, excluding lazily loaded 3D and AI chunks. | Bundle analysis (Proposed) |
 | Performance | NFR-006 | Total font payload ≤ 150 kB compressed for the initial page. | Font audit |
 | Performance | NFR-007 | 3D and Character bundles load only after an explicit visitor action; content is never blocked by them. | E2E test + network trace |
-| Performance | NFR-008 | 3D scenes sustain 30 fps minimum on low tier and 60 fps target on mid tier; quality degrades before content does. | Device matrix test |
+| Performance | NFR-008 | 3D scenes meet the tier targets in the 3D performance strategy: ≥ 30 fps on low/medium (24 fps floor), 60 fps on high/ultra; quality degrades before content does. | Device matrix test |
 | Accessibility | NFR-009 | WCAG 2.2 AA conformance across all released templates and both languages. | axe + manual NVDA/VoiceOver audit |
 | Accessibility | NFR-010 | Every function is operable by keyboard alone, with visible focus and no focus traps outside modals. | Keyboard test plan |
 | Accessibility | NFR-011 | Text contrast ≥ 4.5:1; large text and UI indicators ≥ 3:1. | Token contrast audit |
@@ -44,10 +44,10 @@ Covers the public site, the CMS admin surface and the supporting runtimes. It ex
 | Security | NFR-016 | OWASP ASVS Level 2 is the design target for the public site. | Security review |
 | Security | NFR-017 | Uploads are type/size validated, malware-scanned, stored privately and served only by short-lived signed URL. | Upload test + review |
 | Security | NFR-018 | Secrets live in a managed secret store; no secret is committed to the repository. | Secret scanning |
-| Security | NFR-019 | Critical dependency vulnerabilities are patched within 7 days and highs within 30 days (Proposed). | Dependabot + release gate |
+| Security | NFR-019 | Vulnerabilities follow the security remediation SLA: critical 24 hours (or mitigated), high 7 days, medium 30 days, low 90 days (Proposed). | Dependabot + release gate |
 | Security | NFR-020 | Admin accounts require MFA and enforce least privilege and session expiry. | Access-control test |
 | Privacy | NFR-021 | Every collected field has a documented purpose, lawful basis and retention period. | Data inventory review |
-| Privacy | NFR-022 | Enquiry records retained 24 months, AI conversations 90 days, application logs 30 days by default (Proposed; legal review required). | Retention configuration audit |
+| Privacy | NFR-022 | Retention follows the approved schedule: active enquiries 24 months after last contact, AI conversations 30 days by default (max 90 with consent), application logs 30 days (Proposed; legal review required). | Retention configuration audit |
 | Privacy | NFR-023 | Visitor data is never used to train models without explicit consent. | AI privacy review |
 | Privacy | NFR-024 | Consent is explicit, granular, revocable and never inferred from continued browsing. | Consent flow test |
 | Privacy | NFR-025 | Verified export or deletion requests are completed within 30 days (Proposed; legal review required). | DSAR runbook test |

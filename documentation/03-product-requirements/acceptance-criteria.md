@@ -55,7 +55,7 @@ Covers nine critical journeys: navigation, enquiry, upload, AI assessment, chara
 ## 8. AC-05 Character controls
 
 - **Given** I load any page, **when** I take no action, **then** the Character is not started, no voice plays and no microphone permission is requested.
-- **Given** the Character is active, **when** I use the controls, **then** start/pause, mute, text/voice, language, disclosure and close all work and their state is announced.
+- **Given** the Character is active, **when** I use the controls, **then** start/pause, mute, disable animation, text/voice, language, disclosure and close all work and their state is announced.
 - **Given** the Character speaks, **when** I read along, **then** a transcript of the same answer is visible.
 - **Given** I press close or Escape, **when** the overlay closes, **then** focus returns to the launcher and the session ends.
 - **Given** I have reduced motion enabled, **when** the Character is active, **then** it stays static while voice and text remain optionally available.

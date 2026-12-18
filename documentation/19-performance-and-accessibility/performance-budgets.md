@@ -38,7 +38,7 @@ Public website templates including immersive and AI surfaces when they ship. Mea
 
 | Resource | Budget | Enforcement |
 | --- | --- | --- |
-| Initial JavaScript (non-3D route) | ≤ 300 KB gzipped | Bundle analysis in CI |
+| Initial JavaScript (non-3D route) | ≤ 200 KB gzipped | Bundle analysis in CI |
 | 3D runtime JavaScript | ≤ 300 KB gzipped, loaded on demand | 3D manifest check |
 | CSS | ≤ 100 KB gzipped | Bundle analysis |
 | Fonts (initial page) | ≤ 150 KB compressed | Font audit; see [typography](../02-brand-identity/typography.md) |

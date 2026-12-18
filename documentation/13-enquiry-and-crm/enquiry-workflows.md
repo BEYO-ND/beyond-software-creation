@@ -29,6 +29,7 @@ data model ([CRM architecture](crm-architecture.md)) or message templates
 stateDiagram-v2
     [*] --> Received
     Received --> Acknowledged
+    Received --> Triaged
     Received --> Spam
     Received --> Duplicate
     Acknowledged --> Triaged
@@ -36,7 +37,9 @@ stateDiagram-v2
     Triaged --> Lost
     Triaged --> Spam
     Qualified --> ConsultationScheduled
+    Qualified --> Lost
     ConsultationScheduled --> Proposal
+    ConsultationScheduled --> Lost
     Proposal --> Won
     Proposal --> Lost
     Won --> Archived
@@ -75,6 +78,7 @@ Public labels are deliberately coarse; internal state names are never shown.
 | `triaged` → `spam` | Coordinator | Confirmed abuse | Second reviewer for borderline cases | Sender suppressed |
 | `triaged` → `duplicate` | Coordinator | Same topic found | Survivor reference recorded | Notes merged, original kept |
 | `qualified` → `consultation_scheduled` | Consultant | Booking confirmed | Consent to schedule | Calendar event |
+| `qualified`/`consultation_scheduled` → `lost` | Consultant | Opportunity closed before proposal | Reason captured | Contact stopped |
 | `consultation_scheduled` → `proposal` | Consultant | Proposal sent | Human review signed off | Proposal metadata linked |
 | `proposal` → `won`/`lost` | Consultant | Decision recorded | Reason captured for `lost` | CRM opportunity closed |
 | Any → `withdrawn` | Coordinator | Visitor request | Identity checked | Contact stopped; deletion assessed |

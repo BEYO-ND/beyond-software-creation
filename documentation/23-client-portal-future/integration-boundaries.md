@@ -20,8 +20,8 @@ Covers integration boundaries only for the future portal.
 
 The portal may reuse:
 
-- The shared identity/auth flow (login, session handling) with portal
-  specific access rules.
+- Shared authentication *patterns and libraries* (Auth.js direction), not the
+  CMS admin identity or its sessions.
 - Design system components (presentational only).
 - Technology patterns: Next.js App Router, TypeScript, PostgreSQL,
   S3-compatible object storage with private buckets and signed URLs.
@@ -48,13 +48,15 @@ The portal must not reuse:
 | --- | --- | --- |
 | Portal projects, milestones, documents, approvals, invoices, messages | Portal | Portal data stores |
 | Public content, enquiries, uploads | Public site | Public stores |
-- Data classification rules apply to portal data (see
-  [data classification](../16-security-and-privacy/data-classification.md)).
+
+Data classification rules apply to portal data (see
+[data classification](../16-security-and-privacy/data-classification.md)).
 
 ## 4. Shared auth flow
 
-- The portal reuses the shared login/session flow; MFA is required for
-  privileged actions.
+- The portal has its own client identity flow (Auth.js direction,
+  passkeys/TOTP). It does not reuse CMS admin identity or sessions; MFA is
+  required for privileged actions.
 - Consent and revocation rules apply to portal data as for all data.
 
 ## 5. Deployment boundary

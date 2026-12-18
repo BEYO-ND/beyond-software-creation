@@ -20,7 +20,7 @@ and security. It assumes no implementation exists yet.
 
 | Boundary | Public site | Portal |
 | --- | --- | --- |
-| Identity | Public auth for visitors | Reuses shared identity flow (login), with portal-specific access rules |
+| Identity | No visitor accounts; anonymous access | Separate client identity (Auth.js direction, passkeys/TOTP). It never reuses CMS admin identity or sessions, though it may share library and design patterns |
 | Data | Public content in public stores | Isolated data stores; no public-site data in portal without a documented boundary rule |
 | Technology | Next.js, Payload CMS, PostgreSQL, S3 | Reuses Next.js, PostgreSQL, S3 patterns; Payload CMS admin is not reused |
 | Deployment | Public site deployable | Separate deployment boundary; domain decision pending |
@@ -90,4 +90,3 @@ services and future portal are separable (see
 - [Access control](../16-security-and-privacy/access-control.md)
 - [ADR-001](../15-technical-architecture/architecture-decision-records/ADR-001-frontend-framework.md)
 - [Data classification](../16-security-and-privacy/data-classification.md)
-- [integration-boundaries.md](integration-boundaries.md)

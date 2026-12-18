@@ -87,6 +87,8 @@ Retention is shown before submission: `[DECISION PENDING: enquiry retention peri
 
 An enquiry is never blocked because a file failed; the text can be submitted.
 
+Legacy `.doc` is discouraged and should be dropped unless the owner requires it: macro-bearing formats are scanned in quarantine and never opened directly on a staff workstation.
+
 ## 7. References and acknowledgement
 
 Format: `[DECISION PENDING]`; Proposed `BEY-{YY}{MM}-{6 Base32 chars}`.

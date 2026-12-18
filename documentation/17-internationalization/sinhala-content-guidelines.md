@@ -8,7 +8,7 @@
 
 ## 1. Purpose
 
-These guidelines define the rules for Sinhala-language content: script use, font pairing with Latin, line height, no falsetto, no mixed scripts in a word, transliteration policy and the review requirement. Sinhala examples appear only here with a note that native review is required.
+These guidelines define the rules for Sinhala-language content: script use, font pairing with Latin, line height, no faux styles, no mixed scripts in a word, transliteration policy and the review requirement. Sinhala examples in this document are drafts that require native review.
 
 ## 2. Scope
 
@@ -33,7 +33,7 @@ Covers Sinhala editorial content and Sinhala UI strings. English rules live in `
 - Apply the same type scale as Latin; increase line height by approximately 0.1–0.2 at each level for Sinhala.
 - Test conjuncts, ligatures and punctuation with real Sinhala content to check clipping.
 
-## 6. No falsetto
+## 6. No faux styles
 
 - Sinhala has no italics or faux bold; do not apply `font-style: italic` or fake weight through styling for Sinhala text.
 - Use bold or weight changes that the font supports natively for emphasis.
@@ -59,13 +59,14 @@ Covers Sinhala editorial content and Sinhala UI strings. English rules live in `
 
 - [ ] Sinhala copy uses the Sinhala script and the paired fonts.
 - [ ] Line height is 1.75–1.9 for body.
-- [ ] No falsetto and no mixed scripts in a word.
+- [ ] No faux styles and no mixed scripts in a word.
 - [ ] Every Sinhala page has a native review record.
 
 ## 11. Related documentation
 
-- `17-internationalization/language-strategy.md`
-- `17-internationalization/english-content-guidelines.md`
-- `17-internationalization/translation-workflows.md`
+- [Language strategy](language-strategy.md)
+- [English content guidelines](english-content-guidelines.md)
+- [Translation workflows](translation-workflows.md)
+- [Content models](../12-cms-and-administration/content-models.md)
 - [Typography](../02-brand-identity/typography.md)
 - [Colour system](../02-brand-identity/colour-system.md)

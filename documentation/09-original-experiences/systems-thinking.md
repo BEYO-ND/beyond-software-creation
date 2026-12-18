@@ -77,8 +77,9 @@ plausibility and never described as representing a BEYO.ND client.
 | Exit | Escape or a visible close returns focus to the DOM map |
 | Keyboard map | Arrow traversal, Tab between regions, Enter select, Escape exit |
 
-The canvas is a single tab stop. Focus never moves into the canvas without an
-explicit action.
+The DOM map precedes the canvas, and the canvas is not a tab stop while it is
+`aria-hidden`. "View in full 3D" enters the interactive canvas; `Esc` exits and
+restores focus.
 
 ## 7. 3D scene specification
 
@@ -90,8 +91,10 @@ explicit action.
   intelligently hidden otherwise; labelling is not delegated to texture text.
 - **Motion:** flow direction may animate slowly; reduced motion shows a static
   arrowed diagram with identical information.
-- **Quality tiers:** T0 = labelled poster + DOM map; T1 = simplified 2D-in-3D
-  layout; T2 = full nodes with limited effects; T3 = full effects.
+- **Quality tiers:** the canonical `low`, `medium`, `high` and `ultra` tiers from
+  [performance strategy](../07-three-dimensional-experience/performance-strategy.md).
+  At `low`, the scene may render as a simplified 2D-in-3D layout; the labelled
+  poster + DOM map is the separate no-canvas fallback.
 - **Node budget:** a visible-node cap is defined with the 3D owner; the graph is
   filtered before rendering rather than culled invisibly.
 - **Interaction parity:** every action available in the scene has a DOM control.

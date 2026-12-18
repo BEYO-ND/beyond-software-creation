@@ -46,8 +46,9 @@ lifecycle vocabulary and one permission model.
    [confidentiality rules](confidentiality-rules.md).
 6. Numbers carry their basis: measured, modelled or estimated, plus a source label.
 7. Superlatives ("world-class", "unique") are avoided unless the owner supplies
-   documented evidence and approves the wording. Withdrawn items are removed
-   promptly and never silently replaced with a different claim.
+   documented evidence and approves the wording.
+8. Withdrawn items are removed promptly and never silently replaced with a
+   different claim.
 
 ## 5. Maturity states
 

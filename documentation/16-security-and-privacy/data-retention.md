@@ -31,6 +31,7 @@ Every period below is a **proposal** pending owner confirmation and legal review
 | Uploaded documents – not used | S3 private | 90 days after last activity | Minimisation |
 | AI conversation messages | Postgres | 30 days (max 90 with consent) | Default short retention |
 | AI traces (Langfuse) | Langfuse | 30 days, redacted | Observability |
+| Character aggregate metrics | Monitoring | 12 months `[OWNER INPUT REQUIRED]` | Non-identifying reliability data |
 | AI embeddings (public content) | Postgres | Until content changes or is unpublished | Derived, rebuildable |
 | Application logs | CloudWatch | 30 days | Debugging |
 | Security / auth logs | CloudWatch / Postgres | 90 days online, 12 months archive | Investigation |

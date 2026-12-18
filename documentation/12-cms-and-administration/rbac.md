@@ -109,7 +109,7 @@ Recovery codes are stored hashed, issued once, and MFA reset is a two-person aud
 | --- | --- | --- | --- |
 | Privileged roles | Quarterly | Super Administrator | Signed review record |
 | All admin accounts and custom roles | Every six months | Technical lead and role owners | Exported user list and role inventory with decisions |
-| Dormant accounts (60 days inactive) | Monthly | Administrator | Automated report |
+| Dormant accounts (60 days inactive → report; disabled at 90 days) | Monthly | Administrator | Automated report |
 | After a role change or incident | Immediately | Super Administrator | Audit entry |
 
 Reviews confirm each account is still needed, still least-privileged and still MFA-enrolled. Findings are closed within 14 days.

@@ -81,7 +81,7 @@ P1 Owner/MD · P2 CEO/sponsor · P3 CTO/technical director · P4 Operations mana
 | ID | Story | Personas | Acceptance note |
 | --- | --- | --- | --- |
 | US-025 | As a visitor, I want the Character to stay off until I invite it, so that it never interrupts me. | All | AC-05 default state. |
-| US-026 | As a visitor, I want to mute, pause, close, switch text/voice and change language at any time, so that I stay in control. | AP-3, AP-5 | AC-05 controls scenario. |
+| US-026 | As a visitor, I want to mute, pause, disable animation, close, switch text/voice and change language at any time, so that I stay in control. | AP-3, AP-5 | AC-05 controls scenario. |
 | US-027 | As a screen-reader user, I want every spoken answer as a transcript, so that voice adds no inaccessible content. | AP-1 | FR-026. |
 | US-028 | As a business owner, I want AI assistance that labels its output preliminary and cites BEYO.ND content, so that I know what to trust. | P1, P2 | AC-04. |
 

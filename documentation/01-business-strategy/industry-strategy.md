@@ -75,6 +75,13 @@ Additional sectors (for example government, non-profit, media, energy,
 telecommunications) are added using the same model when the owner prioritises
 them. `[OWNER INPUT REQUIRED: industry priority order]`
 
+Capability areas map to the Engineering Divisions: software engineering →
+Enterprise Platforms and Digital Products; automation and AI → Intelligence &
+Automation; cloud → Cloud & Infrastructure; data intelligence → Data & Connected
+Systems; integration → Integration Engineering; security → Cybersecurity &
+Secure Engineering; emerging technology → Research & Emerging Technology. See
+[Engineering Divisions](../04-information-architecture/engineering-divisions.md).
+
 ## 6. Adding an industry via the CMS
 
 The workflow must not require a code change.

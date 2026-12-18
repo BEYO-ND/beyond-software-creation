@@ -28,10 +28,18 @@ planning. Domain registration is an owner input.
 
 | Record | Purpose |
 | --- | --- |
-| A / CNAME for `www` | Alias to the Cloudflare-proxied target |
-| A / CNAME for apex | Alias to the Cloudflare-proxied target |
-| TXT | Domain ownership / verification records as required |
-| MX | Email delivery, as required |
+| A / AAAA (apex) | Apex to the Cloudflare-proxied origin (Cloudflare CNAME flattening may be used instead of a static address) |
+| CNAME `www` | Alias to the apex, which then permanently redirects to the canonical host |
+| TXT | Domain ownership / verification records |
+| MX | Email delivery |
+| TXT (SPF) | Authorised senders |
+| CNAME/TXT (DKIM) | Email signing keys |
+| TXT (DMARC) | Policy and aggregate-report address |
+| CAA | Optional: restrict which certificate authorities may issue |
+
+Canonical host policy: `beyond.lk` is canonical; `www.beyond.lk` returns a 301 to
+the equivalent apex URL, and HTTP is 301-redirected to HTTPS. This must match the
+canonical URLs used in SEO ([multilingual SEO](../17-internationalization/multilingual-seo.md)).
 
 ## 5. Cloudflare proxy
 
@@ -48,8 +56,12 @@ decision register; no DNS record for a future subdomain is created.
 
 ## 7. Email DNS
 
-Email DNS records (MX and SPF/DKIM as required) are configured only when
-email delivery is required; see [Integration strategy](../14-integrations-and-communications/integration-strategy.md).
+Email DNS records (MX, SPF, DKIM and DMARC) are configured before transactional
+email is used; see [Integration strategy](../14-integrations-and-communications/integration-strategy.md).
+DMARC starts at `p=none` for observation, then moves to `quarantine` or
+`reject` once legitimate senders are aligned; the final policy is an owner
+decision with the email provider. DNSSEC is `[DECISION PENDING]` because it
+changes registrar configuration and key management.
 
 ## 8. Risks
 
@@ -61,6 +73,8 @@ email delivery is required; see [Integration strategy](../14-integrations-and-co
 ## 9. Acceptance criteria
 
 - [ ] `beyond.lk` resolves correctly with the proxy enabled.
+- [ ] `www` permanently redirects to the apex and HTTP to HTTPS.
+- [ ] SPF, DKIM and DMARC records are verified before email is sent.
 - [ ] No subdomain record exists for a subdomain not yet decided.
 
 ## 10. Related documentation

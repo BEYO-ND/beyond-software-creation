@@ -17,7 +17,7 @@ Covers editorial content, UI strings and CMS-managed copy. Tooling, message cata
 ## 3. Workflow
 
 1. **Source:** English source content is authored and reviewed.
-2. **Draft:** a machine translation produces a draft; the draft is stored with status `Draft`.
+2. **Draft:** a qualified translator produces the draft, optionally assisted by machine translation; the draft is stored with status `Draft`.
 3. **Native review:** a qualified Sinhala reviewer checks meaning, script, terminology and tone.
 4. **Publish:** only reviewed Sinhala is published; the English source is unchanged.
 5. **Track:** translation status is recorded per document in the CMS.
@@ -78,8 +78,8 @@ flowchart LR
 
 ## 10. Related documentation
 
-- `17-internationalization/language-strategy.md`
-- `17-internationalization/sinhala-content-guidelines.md`
-- `17-internationalization/localization-architecture.md`
+- [Language strategy](language-strategy.md)
+- [Sinhala content guidelines](sinhala-content-guidelines.md)
+- [Localization architecture](localization-architecture.md)
 - [Content models](../12-cms-and-administration/content-models.md)
 - [ADR-011: Internationalization](../15-technical-architecture/architecture-decision-records/ADR-011-i18n.md)

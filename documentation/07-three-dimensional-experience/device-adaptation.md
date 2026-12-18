@@ -78,8 +78,8 @@ The Visitor can always override quality in settings (Low / Medium / High / Ultra
 
 | Breakpoint | Canvas | DOM chrome | Notes |
 | --- | --- | --- | --- |
-| < 640 px | Full width, ~60vh | Bottom sheet controls | Touch-first; text panel full height |
-| 640–1024 px | Full width, ~70vh | Side panel collapsible | Tablet |
+| < 768 px | Full width, ~60vh | Bottom sheet controls | Touch-first; text panel full height |
+| 768–1024 px | Full width, ~70vh | Side panel collapsible | Tablet |
 | ≥ 1024 px | 16:9 stage | Persistent side rail | Desktop |
 | Landscape phone | Full height | Minimal overlay | Safe-area insets respected |
 | Ultra-wide | Max width container | Centred content | No stretched FOV |

@@ -73,7 +73,7 @@ erDiagram
 | `ai_conversation` | `id`, `session_hash`, `agent_id`, `locale`, `consent_at`, `expires_at` | Anonymous, short-lived |
 | `ai_message` | `id`, `conversation_id`, `role`, `content`, `redacted`, `tokens`, `model`, `created_at` | Redaction before store |
 | `ai_embedding` | `id`, `source_type`, `source_id`, `locale`, `chunk_index`, `content_hash`, `embedding vector(1536)`, `metadata` | Dimension follows the chosen model |
-| `search_document` | `id`, `source_type`, `source_id`, `locale`, `title`, `summary`, `body`, `url`, `facets`, `tsv`, `updated_at` | Rebuildable projection |
+| `search_document` | `id`, `source_type`, `source_id`, `locale`, `title`, `summary`, `body`, `url`, `facets`, `tsv`, `content_hash`, `embedding` (optional), `updated_at` | Rebuildable projection |
 | `consent_record` | `id`, `subject_hash`, `purpose`, `granted`, `policy_version`, `created_at` | Evidence of choices |
 
 ## 7. Indexing

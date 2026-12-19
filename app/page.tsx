@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { HeroVisual } from "@/components/hero-visual";
+import { UniverseSection } from "@/components/universe/universe-section";
 import { divisions, industries } from "@/lib/site";
 
 const identities = [
@@ -115,6 +116,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <UniverseSection />
 
       <section className="border-b border-hairline">
         <div className="container-page py-20 md:py-28">

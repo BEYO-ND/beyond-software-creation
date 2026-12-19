@@ -3,32 +3,34 @@ import { primaryNav, siteName } from "@/lib/site";
 
 export function SiteHeader() {
   return (
-    <header className="z-header sticky top-0 border-b border-hairline bg-canvas/90 backdrop-blur">
-      <div className="container-page flex h-16 items-center justify-between gap-6">
+    <header className="z-header sticky top-0 border-b border-hairline bg-canvas/80 backdrop-blur-md">
+      <div className="container-page flex h-[72px] items-center justify-between gap-6">
         <Link
           href="/"
           aria-label={`${siteName} home`}
-          className="font-display text-lg font-medium tracking-tight text-ink"
+          className="flex items-baseline gap-3"
         >
           {/* Text wordmark placeholder: the official logo will replace this. */}
-          {siteName}
+          <span className="font-display text-lg font-medium tracking-tight text-ink">
+            {siteName}
+          </span>
+          <span className="hidden font-mono text-[10px] uppercase tracking-[0.22em] text-ink-faint sm:inline">
+            N-Dimensional
+          </span>
         </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
           {primaryNav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="text-sm text-ink-muted transition-colors hover:text-ink"
-            >
+            <Link key={item.href} href={item.href} className="nav-link">
               {item.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden lg:block">
-          <Link href="/engineering" className="btn-secondary text-sm">
-            Start with engineering
+        <div className="hidden items-center gap-5 lg:flex">
+          <span aria-hidden="true" className="h-4 w-px bg-hairline" />
+          <Link href="/engineering" className="link-arrow">
+            Start with engineering <span aria-hidden="true">→</span>
           </Link>
         </div>
 
@@ -38,7 +40,7 @@ export function SiteHeader() {
           </summary>
           <nav
             aria-label="Mobile"
-            className="absolute right-0 mt-2 w-60 rounded-lg border border-hairline bg-raised p-2 shadow-2xl"
+            className="absolute right-0 mt-2 w-64 rounded-xl border border-hairline bg-raised p-2 shadow-2xl"
           >
             <ul className="flex flex-col">
               {primaryNav.map((item) => (

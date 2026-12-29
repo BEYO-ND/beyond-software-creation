@@ -130,7 +130,7 @@ export default async function HomePage({
           <div className="grid items-center gap-12 pt-10 pb-14 lg:grid-cols-12 lg:gap-10 lg:pt-14 lg:pb-20 xl:pt-16">
             <div className="lg:col-span-7">
               <h1 className="display-xl hero-rise text-ink">
-                <RichText text={dict.hero.headlineLine1} />
+                <RichText text={dict.hero.headlineLine1} />{" "}
                 <br />
                 <RichText text={dict.hero.headlineLine2} />
               </h1>

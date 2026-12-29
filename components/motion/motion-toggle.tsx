@@ -34,6 +34,7 @@ export function MotionToggle({
   return (
     <button
       type="button"
+      data-testid="motion-toggle"
       aria-label={label}
       aria-pressed={!isOn}
       onClick={toggleMotionPreference}

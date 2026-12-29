@@ -1,5 +1,6 @@
 "use client";
 
+import type { KeyboardEvent as ReactKeyboardEvent } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -77,6 +78,7 @@ export function SiteHeader({
   const dialogRef = useRef<HTMLDialogElement>(null);
   const dialogCloseRef = useRef<HTMLButtonElement>(null);
   const restoreMenuFocusRef = useRef(false);
+  const pendingMainFocusRef = useRef(false);
 
   const href = (p: string) => localizeHref(p, locale);
   const isExact = (p: string) => currentPath === p;
@@ -96,6 +98,12 @@ export function SiteHeader({
     const d = dialogRef.current;
     if (d && d.open) d.close();
     setDialogOpen(false);
+    if (pendingMainFocusRef.current) {
+      pendingMainFocusRef.current = false;
+      requestAnimationFrame(() => {
+        document.getElementById("main")?.focus({ preventScroll: true });
+      });
+    }
   }, [pathname]);
 
   // Mega menu dismissal: outside click, Escape, focus leaving header.
@@ -152,6 +160,43 @@ export function SiteHeader({
   const requestCloseDialog = () => {
     restoreMenuFocusRef.current = true;
     setDialogOpen(false);
+  };
+
+  const requestNavigateFromDialog = () => {
+    restoreMenuFocusRef.current = false;
+    pendingMainFocusRef.current = true;
+    setDialogOpen(false);
+  };
+
+  const handleDialogKeyDown = (e: ReactKeyboardEvent<HTMLDialogElement>) => {
+    if (e.key !== "Tab") return;
+    const dialog = e.currentTarget;
+    const focusables = Array.from(
+      dialog.querySelectorAll<HTMLElement>(
+        'a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )
+    ).filter(
+      (el) =>
+        el.getClientRects().length > 0 &&
+        getComputedStyle(el).display !== "none" &&
+        getComputedStyle(el).visibility !== "hidden"
+    );
+    if (focusables.length === 0) {
+      e.preventDefault();
+      return;
+    }
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    const active = document.activeElement as HTMLElement | null;
+    if (e.shiftKey) {
+      if (!active || active === first || !dialog.contains(active)) {
+        e.preventDefault();
+        last.focus();
+      }
+    } else if (!active || active === last || !dialog.contains(active)) {
+      e.preventDefault();
+      first.focus();
+    }
   };
 
   useEffect(() => {
@@ -407,6 +452,7 @@ export function SiteHeader({
         aria-labelledby="mobile-menu-title"
         aria-describedby="mobile-menu-desc"
         className="mobile-sheet"
+        onKeyDown={handleDialogKeyDown}
         onClose={handleDialogClosed}
         onCancel={(e) => {
           e.preventDefault();
@@ -448,7 +494,7 @@ export function SiteHeader({
                       <Link
                         href={href(l.path)}
                         aria-current={isExact(l.path) ? "page" : undefined}
-                        onClick={() => setDialogOpen(false)}
+                        onClick={requestNavigateFromDialog}
                         className={`flex min-h-12 items-center justify-between text-base font-medium ${
                           isExact(l.path) ? "text-accent" : "text-ink"
                         }`}
@@ -471,7 +517,7 @@ export function SiteHeader({
                         <Link
                           href={href(path)}
                           aria-current={isExact(path) ? "page" : undefined}
-                          onClick={() => setDialogOpen(false)}
+                          onClick={requestNavigateFromDialog}
                           className={`flex min-h-11 items-center py-2 text-sm ${
                             isExact(path) ? "text-accent" : "text-ink"
                           }`}
@@ -492,7 +538,7 @@ export function SiteHeader({
                       <Link
                         href={href(l.path)}
                         aria-current={isExact(l.path) ? "page" : undefined}
-                        onClick={() => setDialogOpen(false)}
+                        onClick={requestNavigateFromDialog}
                         className={`flex min-h-11 items-center text-sm ${
                           isExact(l.path) ? "text-accent" : "text-ink-muted"
                         }`}
@@ -521,7 +567,7 @@ export function SiteHeader({
           <div className="px-6 pb-7">
             <Link
               href={href("/contact")}
-              onClick={() => setDialogOpen(false)}
+              onClick={requestNavigateFromDialog}
               className="btn-primary w-full"
             >
               {common.primaryCta}

@@ -13,6 +13,9 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Optional isolated build directory (e.g. NEXT_DIST_DIR=.next-prod) so production
+  // builds and QA never overwrite a developer's running `next dev` output in .next/.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   turbopack: {
     root: process.cwd(),
   },

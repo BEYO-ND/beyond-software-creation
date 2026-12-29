@@ -64,8 +64,8 @@ export function SectionIndex({
 }) {
   return (
     <div className={`section-index ${className}`} data-reveal>
-      <span className="section-index-label">{label}</span>
-      {meta ? <span className="section-index-meta">{meta}</span> : null}
+      <span className="section-index-label">{typeof label === "string" ? <RichText text={label} /> : label}</span>
+      {meta ? <span className="section-index-meta">{typeof meta === "string" ? <RichText text={meta} /> : meta}</span> : null}
     </div>
   );
 }
@@ -117,7 +117,7 @@ export function SectionHeader({
       ) : null}
       <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
         <div className="lg:col-span-8" data-reveal>
-          <HeadingTag className="display-lg">{title}</HeadingTag>
+          <HeadingTag className="display-lg">{typeof title === "string" ? <RichText text={title} /> : title}</HeadingTag>
           {lead ? (
             <p className="body-lead mt-6 max-w-2xl">
               {typeof lead === "string" ? <RichText text={lead} /> : lead}
@@ -127,7 +127,7 @@ export function SectionHeader({
         {action ? (
           <div className="flex lg:col-span-4 lg:justify-end" data-reveal>
             <Link href={action.href} className="btn-secondary w-full sm:w-auto lg:w-auto">
-              {action.label}
+              <RichText text={action.label} />
               <ArrowRightIcon size={16} />
             </Link>
           </div>
@@ -230,7 +230,7 @@ export function PageHero({
                   className={`border-hairline px-5 py-6 first:pl-0 sm:px-6 sm:py-7 lg:first:pl-0 ${bClass}`}
                 >
                   <dt className="font-mono text-[0.72rem] uppercase tracking-[0.16em] text-ink-faint">
-                    {f.label}
+                    <RichText text={f.label} />
                   </dt>
                   <dd className="mt-2 text-base font-semibold text-ink">
                     <RichText text={f.value} />
@@ -277,14 +277,14 @@ export function CalloutBand({
         </div>
         <div className="flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
           <div className="max-w-3xl" data-reveal>
-            <h2 className="display-band">{title}</h2>
+            <h2 className="display-band"><RichText text={title} /></h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
               <RichText text={body} />
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 lg:shrink-0" data-reveal>
             <Link href={primaryHref} className="btn-primary w-full sm:w-auto lg:w-auto">
-              {primaryLabel}
+              <RichText text={primaryLabel} />
               <ArrowRightIcon size={16} />
             </Link>
             {secondaryLabel && secondaryHref ? (
@@ -292,7 +292,7 @@ export function CalloutBand({
                 href={secondaryHref}
                 className="btn-secondary w-full sm:w-auto lg:w-auto"
               >
-                {secondaryLabel}
+                <RichText text={secondaryLabel} />
               </Link>
             ) : null}
           </div>

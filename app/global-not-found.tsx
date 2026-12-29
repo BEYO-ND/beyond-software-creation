@@ -1,7 +1,10 @@
 import Link from "next/link";
 import "./globals.css";
 
+import { getSiteUrl } from "@/lib/config";
+
 export const metadata = {
+  metadataBase: new URL(getSiteUrl()),
   title: "404 — Not Found | BEYO.ND",
   robots: { index: false, follow: true },
 };

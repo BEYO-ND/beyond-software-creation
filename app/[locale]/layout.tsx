@@ -242,7 +242,7 @@ export default async function LocaleLayout({
           }))}
         />
 
-        <main id="main" tabIndex={-1} className="pt-[68px] xl:pt-[120px]" data-surface="void">
+        <main id="main" tabIndex={-1} className="overflow-x-clip pt-[68px] xl:pt-[120px]" data-surface="void">
           {/* No-JS navigation fallback — hidden immediately by html.js when JS runs */}
           <nav
             aria-label={dict.nav.noJsNavLabel}

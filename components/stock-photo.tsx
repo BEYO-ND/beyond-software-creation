@@ -26,8 +26,8 @@ export function StockPhoto({
   className = "",
 }: StockPhotoProps) {
   return (
-    <figure className={`m-0 ${className}`}>
-      <div className={`relative overflow-hidden border border-hairline bg-raised ${aspectClass[aspect]}`}>
+    <figure className={`m-0 ${className}`} data-reveal="fade">
+      <div className={`img-zoom relative overflow-hidden border border-hairline bg-raised ${aspectClass[aspect]}`}>
         <Image
           src={src}
           alt={alt}

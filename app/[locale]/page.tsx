@@ -11,6 +11,8 @@ import { RichText } from "@/components/rich-text";
 import { SectionHeader, SectionIndex } from "@/components/page-primitives";
 import { ArrowRightIcon } from "@/components/icons";
 import { PhotoGrid } from "@/components/photo-grid";
+import { MarqueeBand } from "@/components/marquee-band";
+import { CountUp } from "@/components/count-up";
 import { stockPhotos } from "@/lib/data/stock-photos";
 import { getDictionary } from "@/lib/i18n";
 import { assertLocale } from "@/lib/i18n/config";
@@ -228,6 +230,8 @@ export default async function HomePage({
           </dl>
         </div>
       </section>
+
+      <MarqueeBand items={locale === "si" ? ["ව්‍යවසාය මෘදුකාංග", "බුද්ධිමත් ස්වයංක්‍රීයකරණය", "ඩිජිටල් නිෂ්පාදන", "ආරක්ෂිත ඉංජිනේරු විද්‍යාව", "ක්ලවුඩ් යටිතල පහසුකම්", "දත්ත පද්ධති"] : ["Enterprise Software", "Intelligent Automation", "Digital Products", "Secure Engineering", "Cloud Infrastructure", "Data Systems"]} />
 
       {/* 2. VISION — Lumen editorial statement (mirrors Villa's light statement band) */}
       <section
@@ -800,6 +804,24 @@ export default async function HomePage({
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section data-surface="void" className="border-y border-hairline bg-void py-14 text-ink sm:py-16">
+        <div className="container-page">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { n: 8, suffix: "", label: locale === "si" ? "ඉංජිනේරු අංශ" : "Engineering divisions" },
+              { n: 9, suffix: "", label: locale === "si" ? "ජීවන චක්‍ර අදියර" : "Lifecycle stages" },
+              { n: 4, suffix: "", label: locale === "si" ? "ප්‍රධාන විසඳුම්" : "Solution pathways" },
+              { n: 50, suffix: "+", label: locale === "si" ? "මූලික දෘශ්‍ය" : "Original visuals" },
+            ].map((s) => (
+              <div key={s.label} className="border-l border-hairline-strong pl-5" data-reveal="fade">
+                <p className="font-mono text-4xl font-semibold text-accent"><CountUp value={s.n} suffix={s.suffix} /></p>
+                <p className="mt-2 text-sm text-ink-muted">{s.label}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

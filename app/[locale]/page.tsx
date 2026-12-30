@@ -348,6 +348,18 @@ export default async function HomePage({
         </div>
       </section>
 
+      <section data-surface="void" className="relative overflow-hidden border-y border-hairline bg-void py-24 text-ink sm:py-32">
+        <div className="absolute inset-0 opacity-30" aria-hidden="true">
+          <img src="/images/stock/10-layered-planes.svg" alt="" className="h-full w-full object-cover" loading="lazy" />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0d0d0c] via-[#0d0d0c]/80 to-transparent" aria-hidden="true" />
+        <div className="container-page relative">
+          <p className="eyebrow hero-rise"><span className="text-red">BEYO.ND</span> / VISUAL BREAK</p>
+          <h2 className="display-lg mt-6 max-w-4xl text-ink">{locale==='si' ? 'සරල පෙනුමක් යටතේ ගැඹුරු ඉංජිනේරු විද්‍යාවක්.' : 'Deep engineering beneath a simple surface.'}</h2>
+          <p className="mt-6 max-w-2xl text-lg text-ink-muted">{locale==='si' ? 'සංකීර්ණ ව්‍යාපාරික ගැටළු පැහැදිලි, විශ්වාසදායක ඩිජිටල් පද්ධති බවට පරිවර්තනය කරන්න.' : 'Turn complex business problems into clear, reliable digital systems.'}</p>
+        </div>
+      </section>
+
       {/* 4. SOFTWARE SOLUTIONS — Lumen specification ledger */}
       <section data-surface="lumen" className="section-pad bg-canvas text-ink">
         <div className="container-page">

@@ -31,9 +31,12 @@ function saveDataActive(): boolean {
   return Boolean(nav.connection?.saveData);
 }
 
+// Round to a stable precision so SSR/CSR HTML attribute serialization is identical across JS engines.
+const f = (n: number) => Math.round(n * 1000) / 1000;
+
 function facePoints(scene: Scene, indices: number[], inner: boolean): string {
   const pts = inner ? scene.innerPoints : scene.outerPoints;
-  return indices.map((i) => `${pts[i].x.toFixed(2)},${pts[i].y.toFixed(2)}`).join(" ");
+  return indices.map((i) => `${f(pts[i].x).toFixed(2)},${f(pts[i].y).toFixed(2)}`).join(" ");
 }
 
 function drawScene2D(
@@ -440,7 +443,7 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
                 }
               });
               const p = posterScene.outerPoints[nearest];
-              return <line key={i} x1={o.x} y1={o.y} x2={p.x} y2={p.y} />;
+              return <line key={i} x1={f(o.x)} y1={f(o.y)} x2={f(p.x)} y2={f(p.y)} />;
             })}
           </g>
 
@@ -465,10 +468,10 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
             {posterScene.connectorPairs.map(([a, b]) => (
               <line
                 key={`c-${a}-${b}`}
-                x1={posterScene.outerPoints[a].x}
-                y1={posterScene.outerPoints[a].y}
-                x2={posterScene.innerPoints[b].x}
-                y2={posterScene.innerPoints[b].y}
+                x1={f(posterScene.outerPoints[a].x)}
+                y1={f(posterScene.outerPoints[a].y)}
+                x2={f(posterScene.innerPoints[b].x)}
+                y2={f(posterScene.innerPoints[b].y)}
               />
             ))}
           </g>
@@ -482,12 +485,12 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
               return (
                 <line
                   key={`ie-${i}`}
-                  x1={p1.x}
-                  y1={p1.y}
-                  x2={p2.x}
-                  y2={p2.y}
-                  strokeOpacity={0.3 + near * 0.55}
-                  strokeWidth={0.8 + near * 0.5}
+                  x1={f(p1.x)}
+                  y1={f(p1.y)}
+                  x2={f(p2.x)}
+                  y2={f(p2.y)}
+                  strokeOpacity={f(0.3 + near * 0.55)}
+                  strokeWidth={f(0.8 + near * 0.5)}
                 />
               );
             })}
@@ -502,13 +505,13 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
               return (
                 <line
                   key={`oe-${i}`}
-                  x1={p1.x}
-                  y1={p1.y}
-                  x2={p2.x}
-                  y2={p2.y}
+                  x1={f(p1.x)}
+                  y1={f(p1.y)}
+                  x2={f(p2.x)}
+                  y2={f(p2.y)}
                   stroke={near > 0.55 ? "#8cf2e8" : "#5fe6d9"}
-                  strokeOpacity={near > 0.55 ? 0.38 + near * 0.58 : 0.2 + near * 0.55}
-                  strokeWidth={0.85 + near * 1.05}
+                  strokeOpacity={f(near > 0.55 ? 0.38 + near * 0.58 : 0.2 + near * 0.55)}
+                  strokeWidth={f(0.85 + near * 1.05)}
                 />
               );
             })}
@@ -516,7 +519,7 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
 
           {/* Inner vertices */}
           {posterScene.innerPoints.map((p, i) => (
-            <circle key={`iv-${i}`} cx={p.x} cy={p.y} r={2.1} fill="#b3a6ff" fillOpacity={0.9} />
+            <circle key={`iv-${i}`} cx={f(p.x)} cy={f(p.y)} r={2.1} fill="#b3a6ff" fillOpacity={0.9} />
           ))}
 
           {/* Outer vertices */}
@@ -525,9 +528,9 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
             return (
               <circle
                 key={`ov-${i}`}
-                cx={p.x}
-                cy={p.y}
-                r={2.2 + near * 1.6}
+                cx={f(p.x)}
+                cy={f(p.y)}
+                r={f(2.2 + near * 1.6)}
                 fill="#04060a"
                 stroke={near > 0.5 ? "#8cf2e8" : "#5fe6d9"}
                 strokeWidth={1.4}
@@ -539,8 +542,8 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
           {posterScene.orbitPoints.map((p, i) => (
             <circle
               key={`op-${i}`}
-              cx={p.x}
-              cy={p.y}
+              cx={f(p.x)}
+              cy={f(p.y)}
               r={i % 3 === 0 ? 4.6 : 3.2}
               fill="#04060a"
               stroke={i % 3 === 0 ? "#8cf2e8" : "#b4c0ce"}

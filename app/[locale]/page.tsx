@@ -90,6 +90,9 @@ export default async function HomePage({
       >
         {/* Architectural drafting guides + original axonometric massing linework */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <div className="absolute -left-32 top-10 h-[420px] w-[420px] bg-[radial-gradient(circle,rgba(95,230,217,0.12)_0%,transparent_68%)] blur-2xl anim-float-slow" />
+          <div className="absolute right-0 top-40 h-[520px] w-[520px] bg-[radial-gradient(circle,rgba(179,166,255,0.10)_0%,transparent_70%)] blur-2xl anim-float" />
+          <div className="absolute bottom-20 left-1/3 h-[260px] w-[260px] bg-[radial-gradient(circle,rgba(95,230,217,0.08)_0%,transparent_72%)] blur-2xl anim-drift" />
           <div className="container-page relative h-full">
             <span className="absolute inset-y-0 left-0 w-px bg-white/[0.05]" />
             <span className="absolute inset-y-0 right-0 w-px bg-white/[0.05]" />
@@ -836,6 +839,27 @@ export default async function HomePage({
           />
           <div className="mt-14">
             <PhotoGrid photos={stockPhotos.slice(0, 12)} columns={4} />
+          </div>
+        </div>
+      </section>
+
+      <section data-surface="void" className="border-b border-hairline bg-void py-0 text-ink">
+        <div className="grid md:grid-cols-2">
+          <div className="relative min-h-[280px] border-b border-hairline md:min-h-[420px] md:border-b-0 md:border-r" data-reveal="fade">
+            <img src="/images/stock/01-dimensional-grid.svg" alt="Original dimensional grid visual" className="absolute inset-0 h-full w-full object-cover opacity-90" loading="lazy" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-6 sm:p-8">
+              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">BEYO.ND / Visual System</p>
+              <p className="mt-2 text-2xl font-semibold text-white">{locale==='si' ? 'මාන ගණිතයෙන් නිර්මාණය' : 'Designed in dimensions'}</p>
+            </div>
+          </div>
+          <div className="relative min-h-[280px] md:min-h-[420px]" data-reveal="fade">
+            <img src="/images/stock/05-orbital-system.svg" alt="Original orbital system visual" className="absolute inset-0 h-full w-full object-cover opacity-90" loading="lazy" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-6 sm:p-8">
+              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">BEYO.ND / Engineering</p>
+              <p className="mt-2 text-2xl font-semibold text-white">{locale==='si' ? 'ව්‍යුහය සහ පැහැදිලිකම' : 'Structure and clarity'}</p>
+            </div>
           </div>
         </div>
       </section>

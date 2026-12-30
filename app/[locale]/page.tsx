@@ -124,6 +124,7 @@ export default async function HomePage({
           </svg>
         </div>
 
+        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/50 to-transparent pointer-events-none" aria-hidden="true" />
         <div className="container-page relative pt-8 pb-0 lg:pt-12 xl:pt-14">
           {/* Top meta row */}
           <div className="hero-rise flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-5">
@@ -159,7 +160,7 @@ export default async function HomePage({
               </p>
 
               <div className="hero-rise mt-10 flex flex-wrap items-center gap-3 sm:gap-4">
-                <Link href={href("/contact")} className="btn-primary w-full sm:w-auto">
+                <Link href={href("/contact")} className="btn-primary w-full sm:w-auto !bg-red !text-white hover:!bg-accent hover:!text-accent-contrast">
                   {dict.hero.ctaPrimary}
                   <ArrowRightIcon size={16} />
                 </Link>
@@ -847,7 +848,7 @@ export default async function HomePage({
             lead={locale === "si" ? "තාක්ෂණය, ව්‍යුහය සහ ඉංජිනේරු චින්තනය නිරූපණය කරන සාමාන්‍ය දෘශ්‍ය තේරීමක් (ගබඩා ඡායාරූප)." : "A curated selection of illustrative stock photographs representing technology, structure, and engineering work."}
           />
           <div className="mt-14">
-            <PhotoGrid photos={stockPhotos.slice(0, 12)} columns={4} />
+            <PhotoGrid photos={stockPhotos.slice(0, 12)} columns={3} />
           </div>
         </div>
       </section>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useRef, useState, type FormEvent } from "react";
+import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { AlertIcon, CheckIcon, CopyIcon, DownloadIcon } from "@/components/icons";
 import { RichText } from "@/components/rich-text";
 import {
@@ -68,6 +68,12 @@ export function EnquiryForm({
   const summaryRef = useRef<HTMLDivElement>(null);
   const statusRef = useRef<HTMLDivElement>(null);
   const firstInputRef = useRef<HTMLInputElement>(null);
+
+  // Move focus into the status panel once it mounts (async fetch results
+  // commit after the current task, so a setTimeout(0) is too early).
+  useEffect(() => {
+    if (failure || sent) statusRef.current?.focus();
+  }, [failure, sent]);
   const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   function fieldId(key: EnquiryFieldKey): string {
@@ -183,7 +189,6 @@ export function EnquiryForm({
     if (!clientResult.ok) {
       if (clientResult.honeypotTriggered) {
         setFailure({ kind: "serverValidation" });
-        setTimeout(() => statusRef.current?.focus(), 0);
         return;
       }
       const mapped: Partial<Record<EnquiryFieldKey, string>> = {};
@@ -233,7 +238,6 @@ export function EnquiryForm({
           return;
         }
         setFailure({ kind: "serverValidation" });
-        setTimeout(() => statusRef.current?.focus(), 0);
         return;
       }
 
@@ -247,7 +251,6 @@ export function EnquiryForm({
           kind: "rateLimited",
           retryAfter: retryBody || (Number.isFinite(retryHeader) ? retryHeader : undefined),
         });
-        setTimeout(() => statusRef.current?.focus(), 0);
         return;
       }
 
@@ -256,10 +259,8 @@ export function EnquiryForm({
       } else {
         setFailure({ kind: "failed" });
       }
-      setTimeout(() => statusRef.current?.focus(), 0);
     } catch {
       setFailure({ kind: "offline" });
-      setTimeout(() => statusRef.current?.focus(), 0);
     } finally {
       setSubmitting(false);
     }

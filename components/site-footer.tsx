@@ -1,68 +1,163 @@
 import Link from "next/link";
-import { companyName, divisions, primaryNav, siteName } from "@/lib/site";
+import { BrandLockup } from "@/components/brand-logo";
+import { LanguageSwitcher } from "@/components/language-switcher";
+import { localizeHref } from "@/lib/i18n/paths";
+import type { Locale } from "@/lib/i18n/config";
+import type { Dictionary } from "@/lib/i18n/types";
+import {
+  capabilitySlugs,
+  divisionSlugs,
+  type CapabilitySlug,
+} from "@/lib/data/structure";
 
-export function SiteFooter() {
+export function SiteFooter({
+  locale,
+  nav,
+  common,
+  capabilities,
+  divisions,
+}: {
+  locale: Locale;
+  nav: Dictionary["nav"];
+  common: Pick<
+    Dictionary["common"],
+    | "languageLabel"
+    | "englishShort"
+    | "sinhalaFull"
+    | "marketsLabel"
+    | "marketsValue"
+    | "divisionsLabel"
+    | "divisionsValue"
+  >;
+  capabilities: Record<CapabilitySlug, string>;
+  divisions: Record<string, string>;
+}) {
+  const href = (p: string) => localizeHref(p, locale);
   const year = new Date().getFullYear();
 
+  const explore = [
+    { label: nav.philosophy, path: "/philosophy" },
+    { label: nav.solutions, path: "/solutions" },
+    { label: nav.technologies, path: "/technologies" },
+    { label: nav.projects, path: "/projects" },
+    { label: nav.industries, path: "/industries" },
+    { label: nav.process, path: "/process" },
+  ];
+
+  const company = [
+    { label: nav.about, path: "/about" },
+    { label: nav.engineering, path: "/engineering" },
+    { label: nav.contact, path: "/contact" },
+    { label: nav.privacy, path: "/privacy" },
+  ];
+
   return (
-    <footer className="relative border-t border-hairline">
-      <div className="container-page py-14 md:py-16">
-        <div className="flex flex-col gap-12 md:flex-row md:justify-between">
-          <div className="max-w-sm">
-            <p className="font-display text-lg tracking-tight">{siteName}</p>
-            <p className="mt-3 text-sm text-ink-muted">
-              Advanced software engineering for complex business problems.{" "}
-              {companyName}.
+    <footer
+      data-surface="void"
+      className="border-t border-hairline bg-canvas text-ink"
+    >
+      <div className="container-page py-16 xl:py-20">
+        <div className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <Link
+              href={href("/")}
+              className="-ml-3.5 -mt-3.5 inline-flex p-3.5"
+            >
+              <BrandLockup width={152} alt="BEYO.ND" />
+            </Link>
+            <p className="mt-6 max-w-md text-sm leading-7 text-ink-muted">
+              {nav.footerTagline}
             </p>
-            <p className="mt-6 font-mono text-xs text-ink-faint">
-              Sri Lanka · International
-            </p>
+            <dl className="mt-8 grid max-w-md grid-cols-2 gap-6 border-t border-hairline pt-6 text-xs">
+              <div>
+                <dt className="text-ink-faint">{common.marketsLabel}</dt>
+                <dd className="mt-1.5 text-sm font-medium text-ink">{common.marketsValue}</dd>
+              </div>
+              <div>
+                <dt className="text-ink-faint">{common.divisionsLabel}</dt>
+                <dd className="mt-1.5 text-sm font-medium text-ink">{common.divisionsValue}</dd>
+              </div>
+            </dl>
           </div>
 
-          <nav
-            aria-label="Footer"
-            className="grid grid-cols-2 gap-10 text-sm sm:gap-16"
-          >
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
             <div>
-              <h2 className="eyebrow">Explore</h2>
-              <ul className="mt-5 space-y-3">
-                {primaryNav.map((item) => (
-                  <li key={item.href}>
+              <h2 className="eyebrow mb-4">{nav.footerExploreTitle}</h2>
+              <ul className="space-y-1">
+                {explore.map((l) => (
+                  <li key={l.path}>
                     <Link
-                      href={item.href}
-                      className="text-ink-muted transition-colors hover:text-ink"
+                      href={href(l.path)}
+                      className="inline-flex min-h-10 items-center text-sm text-ink-muted transition-colors hover:text-accent"
                     >
-                      {item.label}
+                      {l.label}
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
             <div>
-              <h2 className="eyebrow">Divisions</h2>
-              <ul className="mt-5 space-y-3">
-                {divisions.slice(0, 4).map((division) => (
-                  <li key={division.slug}>
+              <h2 className="eyebrow mb-4">{nav.footerCompanyTitle}</h2>
+              <ul className="space-y-1">
+                {company.map((l) => (
+                  <li key={l.path}>
                     <Link
-                      href={`/engineering/${division.slug}`}
-                      className="text-ink-muted transition-colors hover:text-ink"
+                      href={href(l.path)}
+                      className="inline-flex min-h-10 items-center text-sm text-ink-muted transition-colors hover:text-accent"
                     >
-                      {division.name}
+                      {l.label}
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
-          </nav>
+            <div className="col-span-2 sm:col-span-1">
+              <h2 className="eyebrow mb-4">{nav.footerCapabilitiesTitle}</h2>
+              <ul className="space-y-1">
+                {divisionSlugs.slice(0, 6).map((slug) => (
+                  <li key={slug}>
+                    <Link
+                      href={href(`/engineering/${slug}`)}
+                      className="inline-flex min-h-10 items-center text-sm text-ink-muted transition-colors hover:text-accent"
+                    >
+                      {divisions[slug]}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
 
-        <div className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-hairline pt-6 text-xs text-ink-faint">
-          <p>
-            © {year} {companyName}. All rights reserved.
-          </p>
-          <p className="font-mono uppercase tracking-[0.2em]">
-            BEYO.ND – N-DIMENSIONAL
-          </p>
+        {/* Capability strip — text index, not cards */}
+        <div className="mt-14 border-t border-hairline pt-8">
+          <ul className="flex flex-wrap gap-x-7 gap-y-2 text-xs text-ink-muted">
+            {capabilitySlugs.map((slug) => (
+              <li key={slug}>
+                <Link
+                  href={href("/solutions")}
+                  className="inline-flex min-h-9 items-center border-b border-transparent hover:border-accent hover:text-accent"
+                >
+                  {capabilities[slug]}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="mt-10 flex flex-col justify-between gap-6 border-t border-hairline pt-8 text-xs text-ink-faint md:flex-row md:items-center">
+          <div className="space-y-2">
+            <p>
+              © {year} BEYO.ND — {nav.footerRights}
+            </p>
+            <p className="max-w-2xl leading-relaxed">{nav.footerHonestyNote}</p>
+          </div>
+          <LanguageSwitcher
+            groupLabel={common.languageLabel}
+            englishLabel={common.englishShort}
+            sinhalaLabel={common.sinhalaFull}
+            compact
+          />
         </div>
       </div>
     </footer>

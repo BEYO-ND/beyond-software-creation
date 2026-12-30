@@ -233,7 +233,7 @@ export default async function HomePage({
                   key={s.label}
                   className={`border-hairline py-6 pr-4 pl-4 first:pl-0 sm:py-8 sm:pl-6 sm:first:pl-0 ${borders}`}
                 >
-                  <dd className="stat-value text-ink">{s.value}</dd>
+                  <dd className="stat-value text-ink"><span className={i % 2 === 0 ? "text-accent" : "text-red"}>{s.value}</span></dd>
                   <dt className="mt-2 text-xs font-medium text-ink-muted sm:text-sm">
                     <RichText text={s.label} />
                   </dt>
@@ -348,15 +348,26 @@ export default async function HomePage({
         </div>
       </section>
 
-      <section data-surface="void" className="relative overflow-hidden border-y border-hairline bg-void py-24 text-ink sm:py-32">
-        <div className="absolute inset-0 opacity-30" aria-hidden="true">
+      <section data-surface="void" className="relative overflow-hidden border-y border-hairline bg-void py-28 text-ink sm:py-36">
+        <div className="absolute inset-0 opacity-40" aria-hidden="true">
           <img src="/images/stock/10-layered-planes.svg" alt="" className="h-full w-full object-cover" loading="lazy" />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0d0d0c] via-[#0d0d0c]/80 to-transparent" aria-hidden="true" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0d0d0c] via-[#0d0d0c]/75 to-[#0d0d0c]/20" aria-hidden="true" />
+        <div className="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-red via-accent to-transparent" aria-hidden="true" />
         <div className="container-page relative">
-          <p className="eyebrow hero-rise"><span className="text-red">BEYO.ND</span> / VISUAL BREAK</p>
-          <h2 className="display-lg mt-6 max-w-4xl text-ink">{locale==='si' ? 'සරල පෙනුමක් යටතේ ගැඹුරු ඉංජිනේරු විද්‍යාවක්.' : 'Deep engineering beneath a simple surface.'}</h2>
-          <p className="mt-6 max-w-2xl text-lg text-ink-muted">{locale==='si' ? 'සංකීර්ණ ව්‍යාපාරික ගැටළු පැහැදිලි, විශ්වාසදායක ඩිජිටල් පද්ධති බවට පරිවර්තනය කරන්න.' : 'Turn complex business problems into clear, reliable digital systems.'}</p>
+          <p className="eyebrow hero-rise"><span className="text-red">BEYO.ND</span> / ENGINEERING DEPTH</p>
+          <h2 className="display-lg mt-6 max-w-4xl text-ink">
+            {locale==='si' ? (
+              <>සරල පෙනුමක් යටතේ <span className="text-accent">ගැඹුරු ඉංජිනේරු විද්‍යාවක්.</span></>
+            ) : (
+              <>Deep engineering beneath a <span className="text-accent">simple surface.</span></>
+            )}
+          </h2>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-muted">{locale==='si' ? 'සංකීර්ණ ව්‍යාපාරික ගැටළු පැහැදිලි, විශ්වාසදායක ඩිජිටල් පද්ධති බවට පරිවර්තනය කරන්න.' : 'Turn complex business problems into clear, reliable digital systems.'}</p>
+          <div className="mt-10 flex items-center gap-4">
+            <span className="h-px w-16 bg-red" aria-hidden="true" />
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-muted">Structure / Clarity / Scale</span>
+          </div>
         </div>
       </section>
 

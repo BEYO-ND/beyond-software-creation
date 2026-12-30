@@ -116,6 +116,7 @@
 
 html {
   background-color: #0d0d0c;
+  overflow-x: hidden;
   color: var(--text-primary);
   font-family: var(--font-sans);
   -webkit-text-size-adjust: 100%;
@@ -554,8 +555,8 @@ main {
 /* Native <dialog> sheet */
 dialog.mobile-sheet {
   margin: 0 0 0 auto;
-  width: min(100vw, 440px);
-  max-width: 100vw;
+  width: min(100%, 440px);
+  max-width: 100%;
   height: 100dvh;
   max-height: 100dvh;
   padding: 0;

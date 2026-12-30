@@ -326,6 +326,7 @@ export function EnquiryForm({
       {errorKeys.length > 0 ? (
         <div
           ref={summaryRef}
+          id={`${base}-summary`}
           tabIndex={-1}
           role="alert"
           className="mt-5 border-l-4 border-danger bg-elevated p-5 text-ink"

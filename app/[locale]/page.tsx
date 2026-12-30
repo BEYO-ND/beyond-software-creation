@@ -101,12 +101,16 @@ export default async function HomePage({
             <span className="absolute inset-y-0 left-2/4 hidden w-px bg-white/[0.04] lg:block" />
             <span className="absolute inset-y-0 left-3/4 hidden w-px bg-white/[0.04] lg:block" />
           </div>
+          <div className="absolute inset-0 opacity-[0.18] mix-blend-screen">
+            <img src="/images/stock/02-signal-network.svg" alt="" aria-hidden="true" className="h-full w-full object-cover" />
+          </div>
+          <div className="absolute inset-y-0 right-0 hidden w-[45%] bg-gradient-to-l from-[#0d0d0c] via-[#0d0d0c]/70 to-transparent lg:block" />
           <svg
             viewBox="0 0 900 900"
             className="absolute -right-24 top-8 hidden h-[780px] w-[780px] text-white lg:block"
             fill="none"
             stroke="currentColor"
-            strokeOpacity="0.065"
+            strokeOpacity="0.09"
             strokeWidth="1"
           >
             {/* Stepped axonometric massing model contours — pure original geometry */}
@@ -137,10 +141,14 @@ export default async function HomePage({
 
           <div className="grid items-center gap-12 pt-10 pb-14 lg:grid-cols-12 lg:gap-10 lg:pt-14 lg:pb-20 xl:pt-16">
             <div className="lg:col-span-7">
+              <div className="hero-rise mb-6 flex items-center gap-4">
+                <span className="h-px w-14 bg-red" aria-hidden="true" />
+                <span className="font-mono text-[11px] uppercase tracking-[0.24em] text-ink-muted">BEYO.ND / N-Dimensional</span>
+              </div>
               <h1 className="display-xl hero-rise text-ink">
                 <RichText text={dict.hero.headlineLine1} />{" "}
                 <br />
-                <RichText text={dict.hero.headlineLine2} />
+                <span className="text-accent"><RichText text={dict.hero.headlineLine2} /></span>
               </h1>
 
               <p className="hero-rise mt-8 max-w-2xl text-lg font-semibold leading-relaxed text-ink sm:text-xl">

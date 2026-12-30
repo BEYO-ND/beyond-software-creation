@@ -86,7 +86,7 @@ export default async function HomePage({
       {/* 1. SIGNATURE HERO — architectural drafting field + monumental type + FIG. 01 plate */}
       <section
         data-surface="void"
-        className="bg-blueprint relative overflow-hidden bg-canvas text-ink"
+        className="bg-blueprint relative flex min-h-[88svh] flex-col overflow-hidden bg-canvas text-ink"
       >
         {/* Architectural drafting guides + original axonometric massing linework */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -125,18 +125,19 @@ export default async function HomePage({
         </div>
 
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/50 to-transparent pointer-events-none" aria-hidden="true" />
-        <div className="container-page relative pt-8 pb-0 lg:pt-12 xl:pt-14">
+        <div className="container-page relative flex flex-1 flex-col justify-center pt-8 pb-0 lg:pt-12 xl:pt-14">
           {/* Top meta row */}
           <div className="hero-rise flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-5">
             <p className="eyebrow">
+              <span className="inline-block h-1.5 w-1.5 bg-red" aria-hidden="true" />
               <RichText text={dict.hero.eyebrow} />
             </p>
             <a
               href="#vision"
-              className="inline-flex min-h-10 items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-ink-muted transition-colors hover:text-accent"
+              className="inline-flex min-h-10 items-center gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-ink-muted transition-colors hover:text-red"
             >
-              <span aria-hidden="true">↓</span>
               <span>{dict.hero.scrollCue}</span>
+              <span aria-hidden="true" className="text-red">↓</span>
             </a>
           </div>
 
@@ -147,9 +148,11 @@ export default async function HomePage({
                 <span className="font-mono text-[11px] uppercase tracking-[0.24em] text-ink-muted">BEYO.ND / N-Dimensional</span>
               </div>
               <h1 className="display-xl hero-rise text-ink">
-                <RichText text={dict.hero.headlineLine1} />{" "}
-                <br />
-                <span className="text-accent"><RichText text={dict.hero.headlineLine2} /></span>
+                <span className="block"><RichText text={dict.hero.headlineLine1} /></span>
+                <span className="block">
+                  <span className="text-accent"><RichText text={dict.hero.headlineLine2} /></span>
+                  <span className="text-red">.</span>
+                </span>
               </h1>
 
               <p className="hero-rise mt-8 max-w-2xl text-lg font-semibold leading-relaxed text-ink sm:text-xl">

@@ -1,7 +1,7 @@
 # Brand Asset Inventory
 
-**Status:** Incomplete – owner assets missing
-**Last updated:** 2026-12-18
+**Status:** In progress – owner assets missing (original derivations on disk pending official sign-off)
+**Last updated:** 2026-12-30
 **Related requirements:** REQ-BRD-006
 
 ---
@@ -15,11 +15,11 @@ No asset is assumed to exist.
 
 | ID | Asset | Format(s) | Status | Source / Storage | Notes |
 | --- | --- | --- | --- | --- | --- |
-| BA-001 | Primary logo (full colour) | SVG, PNG | **Missing** | `[OWNER INPUT REQUIRED]` | Official asset only |
+| BA-001 | Primary logo (full colour) | SVG, PNG | **Original derivation** (`public/brand/beyond-lockup.png`, 580x440) | `public/brand/beyond-lockup.png` | Pending official SVG master sign-off; never stretch/rotate/recolour/filter |
 | BA-002 | Reversed logo (dark backgrounds) | SVG, PNG | **Missing** | `[OWNER INPUT REQUIRED]` | |
 | BA-003 | Monochrome logo (black) | SVG, PNG | **Missing** | `[OWNER INPUT REQUIRED]` | |
 | BA-004 | Monochrome logo (white) | SVG, PNG | **Missing** | `[OWNER INPUT REQUIRED]` | |
-| BA-005 | Symbol/favicon mark | SVG, PNG 16/32/180 | **Missing** | `[OWNER INPUT REQUIRED]` | |
+| BA-005 | Symbol/favicon mark | SVG, PNG 16/32/180 | **Original derivation** (`public/brand/beyond-symbol.png`, 294x294) | `public/brand/beyond-symbol.png` | Pending official SVG master sign-off; symbol minimum 24px |
 | BA-006 | Brand fonts (licences) | WOFF2, licence | **Pending** | `[OWNER INPUT REQUIRED]` | May use open-source fonts |
 | BA-007 | Official colour values | HEX/RGB/CMYK/Pantone | **Missing** | `[OWNER INPUT REQUIRED]` | Do not assume |
 | BA-008 | Logo usage guide (if it exists) | PDF | **Missing** | `[OWNER INPUT REQUIRED]` | |

@@ -21,6 +21,7 @@
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-danger: var(--danger);
+  --color-red: var(--red);
 }
 
 :root,
@@ -43,6 +44,7 @@
   --success: #4ade9e;
   --warning: #f5b74e;
   --danger: #ff8c95;
+  --red: #ff6a5f;
 
   /* Sharp invert button tokens — architectural spec-sheet behaviour */
   --btn-p-bg: #f4f3ef;
@@ -87,6 +89,7 @@
   --success: #136c43;
   --warning: #7a4b06;
   --danger: #b42335;
+  --red: #c93a2f;
 
   --btn-p-bg: #0d0d0c;
   --btn-p-fg: #ffffff;
@@ -862,7 +865,7 @@ html[data-motion="off"] .reveal-in {
   position: absolute;
   left: 0; bottom: 0;
   width: 100%; height: 1px;
-  background: var(--accent);
+  background: linear-gradient(90deg, var(--red), var(--accent));
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 260ms ease;

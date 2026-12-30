@@ -93,6 +93,7 @@ export default async function HomePage({
           <div className="absolute -left-32 top-10 h-[420px] w-[420px] bg-[radial-gradient(circle,rgba(95,230,217,0.12)_0%,transparent_68%)] blur-2xl anim-float-slow" />
           <div className="absolute right-0 top-40 h-[520px] w-[520px] bg-[radial-gradient(circle,rgba(179,166,255,0.10)_0%,transparent_70%)] blur-2xl anim-float" />
           <div className="absolute bottom-20 left-1/3 h-[260px] w-[260px] bg-[radial-gradient(circle,rgba(95,230,217,0.08)_0%,transparent_72%)] blur-2xl anim-drift" />
+          <div className="absolute top-1/2 right-1/4 h-[220px] w-[220px] bg-[radial-gradient(circle,rgba(255,106,95,0.10)_0%,transparent_72%)] blur-2xl anim-pulse-soft" />
           <div className="container-page relative h-full">
             <span className="absolute inset-y-0 left-0 w-px bg-white/[0.05]" />
             <span className="absolute inset-y-0 right-0 w-px bg-white/[0.05]" />
@@ -819,9 +820,9 @@ export default async function HomePage({
               { n: 9, suffix: "", label: locale === "si" ? "ජීවන චක්‍ර අදියර" : "Lifecycle stages" },
               { n: 4, suffix: "", label: locale === "si" ? "ප්‍රධාන විසඳුම්" : "Solution pathways" },
               { n: 50, suffix: "+", label: locale === "si" ? "මූලික දෘශ්‍ය" : "Original visuals" },
-            ].map((s) => (
+            ].map((s, i) => (
               <div key={s.label} className="border-l border-hairline-strong pl-5" data-reveal="fade">
-                <p className="font-mono text-4xl font-semibold text-accent"><CountUp value={s.n} suffix={s.suffix} /></p>
+                <p className={`font-mono text-4xl font-semibold ${i % 2 === 0 ? "text-accent" : "text-red"}`}><CountUp value={s.n} suffix={s.suffix} /></p>
                 <p className="mt-2 text-sm text-ink-muted">{s.label}</p>
               </div>
             ))}

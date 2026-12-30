@@ -10,6 +10,8 @@ import { EnquiryForm } from "@/components/enquiry/enquiry-form";
 import { RichText } from "@/components/rich-text";
 import { SectionHeader, SectionIndex } from "@/components/page-primitives";
 import { ArrowRightIcon } from "@/components/icons";
+import { PhotoGrid } from "@/components/photo-grid";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { getDictionary } from "@/lib/i18n";
 import { assertLocale } from "@/lib/i18n/config";
 import { localizeHref } from "@/lib/i18n/paths";
@@ -798,6 +800,20 @@ export default async function HomePage({
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* 8b. VISUAL GALLERY — editorial image band */}
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader
+            index="08 / VISUALS"
+            title={locale === "si" ? "දෘශ්‍ය පර්යාවලෝකනය" : "Visual Perspective"}
+            lead={locale === "si" ? "තාක්ෂණය, ව්‍යුහය සහ ඉංජිනේරු චින්තනය නිරූපණය කරන සාමාන්‍ය දෘශ්‍ය තේරීමක් (ගබඩා ඡායාරූප)." : "A curated selection of illustrative stock photographs representing technology, structure, and engineering work."}
+          />
+          <div className="mt-14">
+            <PhotoGrid photos={stockPhotos.slice(0, 12)} columns={4} />
           </div>
         </div>
       </section>

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs, CalloutBand, PageHero, SectionHeader } from "@/components/page-primitives";
+import { PhotoGrid } from "@/components/photo-grid";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { RichText } from "@/components/rich-text";
 import { ArrowRightIcon } from "@/components/icons";
 import { getDictionary } from "@/lib/i18n";
@@ -214,6 +216,13 @@ export default async function SolutionsPage({
             </p>
             <p className="mt-2 text-xs text-ink-faint">{dict.common.abilityDisclaimer}</p>
           </div>
+        </div>
+      </section>
+
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader index="05 / VISUALS" title={locale === "si" ? "විසඳුම් සන්දර්භ" : "Solution Context"} lead={locale === "si" ? "ව්‍යාපාරික සහ තාක්ෂණික සන්දර්භ නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing business and technology contexts."} />
+          <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(18, 24)} columns={3} /></div>
         </div>
       </section>
 

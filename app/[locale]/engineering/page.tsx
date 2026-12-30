@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRightIcon } from "@/components/icons";
 import { Breadcrumbs, CalloutBand, PageHero, SectionHeader, SectionIndex } from "@/components/page-primitives";
+import { PhotoGrid } from "@/components/photo-grid";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { RichText } from "@/components/rich-text";
 import { getDictionary } from "@/lib/i18n";
 import { localizeHref } from "@/lib/i18n/paths";
@@ -150,6 +152,13 @@ export default async function EngineeringPage({
             </div>
             <p className="sr-only">{plainText(dict.divisionsPage.disclaimerTitle)}</p>
           </div>
+        </div>
+      </section>
+
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader index="05 / VISUALS" title={locale === "si" ? "ඉංජිනේරු පරිසරය" : "Engineering Environment"} lead={locale === "si" ? "ඉංජිනේරු විද්‍යාව, යටිතල සහ නිෂ්පාදන වැඩ නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing engineering, infrastructure, and product work."} />
+          <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(46, 50)} columns={4} /></div>
         </div>
       </section>
 

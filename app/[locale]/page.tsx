@@ -86,7 +86,7 @@ export default async function HomePage({
       {/* 1. SIGNATURE HERO — architectural drafting field + monumental type + FIG. 01 plate */}
       <section
         data-surface="void"
-        className="bg-blueprint relative flex min-h-[88svh] flex-col overflow-hidden bg-canvas text-ink"
+        className="bg-blueprint grain-overlay relative flex min-h-[88svh] flex-col overflow-hidden bg-canvas text-ink"
       >
         {/* Architectural drafting guides + original axonometric massing linework */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -223,7 +223,7 @@ export default async function HomePage({
 
         {/* Structural fact ledger — real architecture counts, no invented metrics */}
         <div className="relative border-t border-hairline-strong bg-canvas">
-          <dl className="container-page grid grid-cols-2 lg:grid-cols-4">
+          <dl className="container-page grid grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
             {dict.hero.stats.map((s, i) => {
               const borders = [
                 "border-r border-b lg:border-b-0",
@@ -849,7 +849,7 @@ export default async function HomePage({
 
       <section data-surface="void" className="border-y border-hairline bg-void py-14 text-ink sm:py-16">
         <div className="container-page">
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
             {[
               { n: 8, suffix: "", label: locale === "si" ? "ඉංජිනේරු අංශ" : "Engineering divisions" },
               { n: 9, suffix: "", label: locale === "si" ? "ජීවන චක්‍ර අදියර" : "Lifecycle stages" },

@@ -7,6 +7,7 @@ import {
   Noto_Sans_Sinhala,
 } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
+import { ScrollProgress } from "@/components/scroll-progress";
 import { SiteHeader } from "@/components/site-header";
 import { RevealController } from "@/components/motion/reveal-controller";
 import { getSiteUrl } from "@/lib/config";
@@ -297,6 +298,7 @@ export default async function LocaleLayout({
         />
 
         <RevealController />
+        <ScrollProgress />
       </body>
     </html>
   );

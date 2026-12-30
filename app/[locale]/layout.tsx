@@ -242,11 +242,6 @@ export default async function LocaleLayout({
           }))}
         />
 
-        {/* Progressive enhancement: React streams async segments in <div hidden id="S:*"> and reveals them
-            via inline script. Without JS, reveal them in pure CSS so every word is visible and readable. */}
-        <noscript>
-          <style>{'div[hidden][id^="S:"] { display: block !important; }'}</style>
-        </noscript>
         <main id="main" tabIndex={-1} className="pt-[68px] xl:pt-[120px]" data-surface="void">
           {/* No-JS navigation fallback — hidden immediately by html.js when JS runs */}
           <nav

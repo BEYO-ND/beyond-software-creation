@@ -34,6 +34,7 @@ export function StockPhoto({
           fill
           priority={priority}
           sizes={sizes}
+          unoptimized
           className="object-cover grayscale-[18%] contrast-[1.02]"
         />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />

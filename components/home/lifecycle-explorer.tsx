@@ -22,6 +22,8 @@ export type LifecycleExplorerLabels = {
   allStagesSummary: string;
 };
 
+const f = (n: number) => Math.round(n * 1000) / 1000;
+
 export function LifecycleExplorer({
   labels,
   stages,
@@ -110,10 +112,10 @@ export function LifecycleExplorer({
               return (
                 <line
                   key={`fwd-${i}`}
-                  x1={x0}
-                  y1={y0}
-                  x2={x1}
-                  y2={y1}
+                  x1={f(x0)}
+                  y1={f(y0)}
+                  x2={f(x1)}
+                  y2={f(y1)}
                   stroke="rgba(95,230,217,0.4)"
                   strokeWidth="1.3"
                   markerEnd={`url(#${idPrefix}-arrow)`}
@@ -143,16 +145,16 @@ export function LifecycleExplorer({
               return (
                 <g key={n.slug}>
                   <circle
-                    cx={n.x}
-                    cy={n.y}
+                    cx={f(n.x)}
+                    cy={f(n.y)}
                     r={selected ? 22 : 15}
                     fill={selected ? "#5fe6d9" : "#080d15"}
                     stroke={selected ? "#8cf2e8" : "rgba(95,230,217,0.55)"}
                     strokeWidth="1.6"
                   />
                   <text
-                    x={n.x}
-                    y={n.y + 4}
+                    x={f(n.x)}
+                    y={f(n.y + 4)}
                     textAnchor="middle"
                     fill={selected ? "#04060a" : "#f3f6f8"}
                     fontFamily="ui-monospace, monospace"

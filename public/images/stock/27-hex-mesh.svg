@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+  <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="800" fill="#0d0d0c"/>
+<rect width="1200" height="800" fill="url(#g)"/>
+<circle cx="600" cy="400" r="60" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="600" cy="400" r="100" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="600" cy="400" r="140" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="600" cy="400" r="180" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="600" cy="400" r="220" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="600" cy="400" r="260" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="600" cy="400" r="300" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="600" cy="400" r="340" fill="none" stroke="#b3a6ff" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="600" y1="400" x2="960.0" y2="400.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="960.0" cy="400.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="947.7" y2="493.2" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="947.7" cy="493.2" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="911.8" y2="580.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="911.8" cy="580.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="854.6" y2="654.6" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="854.6" cy="654.6" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="780.0" y2="711.8" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="780.0" cy="711.8" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="693.2" y2="747.7" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="693.2" cy="747.7" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="600.0" y2="760.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="600.0" cy="760.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="506.8" y2="747.7" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="506.8" cy="747.7" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="420.0" y2="711.8" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="420.0" cy="711.8" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="345.4" y2="654.6" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="345.4" cy="654.6" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="288.2" y2="580.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="288.2" cy="580.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="252.3" y2="493.2" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="252.3" cy="493.2" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="240.0" y2="400.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="240.0" cy="400.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="252.3" y2="306.8" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="252.3" cy="306.8" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="288.2" y2="220.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="288.2" cy="220.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="345.4" y2="145.4" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="345.4" cy="145.4" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="420.0" y2="88.2" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="420.0" cy="88.2" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="506.8" y2="52.3" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="506.8" cy="52.3" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="600.0" y2="40.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="600.0" cy="40.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="693.2" y2="52.3" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="693.2" cy="52.3" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="780.0" y2="88.2" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="780.0" cy="88.2" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="854.6" y2="145.4" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="854.6" cy="145.4" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="911.8" y2="220.0" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="911.8" cy="220.0" r="4" fill="#5fe6d9"/>
+<line x1="600" y1="400" x2="947.7" y2="306.8" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="947.7" cy="306.8" r="4" fill="#5fe6d9"/>
+<circle cx="600" cy="400" r="10" fill="#b3a6ff"/>
+<text x="60" y="96" font-family="monospace" font-size="13" fill="#b3a6ff" fill-opacity="0.8" letter-spacing="3">HEX MESH</text>
+<g fill="none" stroke="#ffffff" stroke-opacity="0.18"><rect x="40" y="40" width="1120" height="720"/><line x1="40" y1="760" x2="1160" y2="760"/></g>
+<text x="60" y="744" font-family="monospace" font-size="14" fill="#b4b2aa" letter-spacing="4">BEYO.ND / FIG.27</text>
+<text x="1140" y="744" text-anchor="end" font-family="monospace" font-size="14" fill="#b4b2aa" letter-spacing="3">HEX-MESH</text>
+</svg>

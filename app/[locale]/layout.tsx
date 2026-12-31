@@ -7,6 +7,8 @@ import {
   Noto_Sans_Sinhala,
 } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
+import { ScrollProgress } from "@/components/scroll-progress";
+import { ScrollFrameBackground } from "@/components/scroll-frame-background";
 import { SiteHeader } from "@/components/site-header";
 import { RevealController } from "@/components/motion/reveal-controller";
 import { getSiteUrl } from "@/lib/config";
@@ -242,7 +244,7 @@ export default async function LocaleLayout({
           }))}
         />
 
-        <main id="main" tabIndex={-1} className="pt-[68px] xl:pt-[120px]" data-surface="void">
+        <main id="main" tabIndex={-1} className="relative z-10 overflow-x-clip pt-[68px] xl:pt-[120px]" data-surface="void">
           {/* No-JS navigation fallback — hidden immediately by html.js when JS runs */}
           <nav
             aria-label={dict.nav.noJsNavLabel}
@@ -280,23 +282,27 @@ export default async function LocaleLayout({
           {children}
         </main>
 
-        <SiteFooter
-          locale={locale}
-          nav={dict.nav}
-          common={{
-            languageLabel: dict.common.languageLabel,
-            englishShort: dict.common.englishShort,
-            sinhalaFull: dict.common.sinhalaFull,
-            marketsLabel: dict.common.marketsLabel,
-            marketsValue: dict.common.marketsValue,
-            divisionsLabel: dict.common.divisionsLabel,
-            divisionsValue: dict.common.divisionsValue,
-          }}
-          capabilities={capabilities}
-          divisions={divisionNames}
-        />
+        <div className="relative z-10">
+          <SiteFooter
+            locale={locale}
+            nav={dict.nav}
+            common={{
+              languageLabel: dict.common.languageLabel,
+              englishShort: dict.common.englishShort,
+              sinhalaFull: dict.common.sinhalaFull,
+              marketsLabel: dict.common.marketsLabel,
+              marketsValue: dict.common.marketsValue,
+              divisionsLabel: dict.common.divisionsLabel,
+              divisionsValue: dict.common.divisionsValue,
+            }}
+            capabilities={capabilities}
+            divisions={divisionNames}
+          />
+        </div>
 
         <RevealController />
+        <ScrollProgress />
+        <ScrollFrameBackground />
       </body>
     </html>
   );

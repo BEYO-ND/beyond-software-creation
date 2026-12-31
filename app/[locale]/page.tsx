@@ -10,6 +10,10 @@ import { EnquiryForm } from "@/components/enquiry/enquiry-form";
 import { RichText } from "@/components/rich-text";
 import { SectionHeader, SectionIndex } from "@/components/page-primitives";
 import { ArrowRightIcon } from "@/components/icons";
+import { PhotoGrid } from "@/components/photo-grid";
+import { MarqueeBand } from "@/components/marquee-band";
+import { CountUp } from "@/components/count-up";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { getDictionary } from "@/lib/i18n";
 import { assertLocale } from "@/lib/i18n/config";
 import { localizeHref } from "@/lib/i18n/paths";
@@ -82,10 +86,14 @@ export default async function HomePage({
       {/* 1. SIGNATURE HERO — architectural drafting field + monumental type + FIG. 01 plate */}
       <section
         data-surface="void"
-        className="bg-blueprint relative overflow-hidden bg-canvas text-ink"
+        className="bg-blueprint grain-overlay relative flex min-h-[88svh] flex-col overflow-hidden bg-canvas text-ink"
       >
         {/* Architectural drafting guides + original axonometric massing linework */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <div className="absolute -left-32 top-10 h-[420px] w-[420px] bg-[radial-gradient(circle,rgba(95,230,217,0.12)_0%,transparent_68%)] blur-2xl anim-float-slow" />
+          <div className="absolute right-0 top-40 h-[520px] w-[520px] bg-[radial-gradient(circle,rgba(179,166,255,0.10)_0%,transparent_70%)] blur-2xl anim-float" />
+          <div className="absolute bottom-20 left-1/3 h-[260px] w-[260px] bg-[radial-gradient(circle,rgba(95,230,217,0.08)_0%,transparent_72%)] blur-2xl anim-drift" />
+          <div className="absolute top-1/2 right-1/4 h-[220px] w-[220px] bg-[radial-gradient(circle,rgba(255,106,95,0.10)_0%,transparent_72%)] blur-2xl anim-pulse-soft" />
           <div className="container-page relative h-full">
             <span className="absolute inset-y-0 left-0 w-px bg-white/[0.05]" />
             <span className="absolute inset-y-0 right-0 w-px bg-white/[0.05]" />
@@ -93,12 +101,16 @@ export default async function HomePage({
             <span className="absolute inset-y-0 left-2/4 hidden w-px bg-white/[0.04] lg:block" />
             <span className="absolute inset-y-0 left-3/4 hidden w-px bg-white/[0.04] lg:block" />
           </div>
+          <div className="absolute inset-0 opacity-[0.18] mix-blend-screen">
+            <img src="/images/stock/02-signal-network.svg" alt="" aria-hidden="true" className="h-full w-full object-cover" />
+          </div>
+          <div className="absolute inset-y-0 right-0 hidden w-[45%] bg-gradient-to-l from-[#0a0a0a]/40 via-[#0a0a0a]/20 to-transparent lg:block" />
           <svg
             viewBox="0 0 900 900"
             className="absolute -right-24 top-8 hidden h-[780px] w-[780px] text-white lg:block"
             fill="none"
             stroke="currentColor"
-            strokeOpacity="0.065"
+            strokeOpacity="0.09"
             strokeWidth="1"
           >
             {/* Stepped axonometric massing model contours — pure original geometry */}
@@ -112,27 +124,35 @@ export default async function HomePage({
           </svg>
         </div>
 
-        <div className="container-page relative pt-8 pb-0 lg:pt-12 xl:pt-14">
+        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" aria-hidden="true" />
+        <div className="container-page relative flex flex-1 flex-col justify-center pt-8 pb-0 lg:pt-12 xl:pt-14">
           {/* Top meta row */}
           <div className="hero-rise flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-5">
             <p className="eyebrow">
+              <span className="inline-block h-1.5 w-1.5 bg-red" aria-hidden="true" />
               <RichText text={dict.hero.eyebrow} />
             </p>
             <a
               href="#vision"
-              className="inline-flex min-h-10 items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-ink-muted transition-colors hover:text-accent"
+              className="inline-flex min-h-10 items-center gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-ink-muted transition-colors hover:text-red"
             >
-              <span aria-hidden="true">↓</span>
               <span>{dict.hero.scrollCue}</span>
+              <span aria-hidden="true" className="text-red">↓</span>
             </a>
           </div>
 
           <div className="grid items-center gap-12 pt-10 pb-14 lg:grid-cols-12 lg:gap-10 lg:pt-14 lg:pb-20 xl:pt-16">
             <div className="lg:col-span-7">
+              <div className="hero-rise mb-6 flex items-center gap-4">
+                <span className="h-px w-14 bg-red" aria-hidden="true" />
+                <span className="font-mono text-[11px] uppercase tracking-[0.24em] text-ink-muted">BEYO.ND / N-Dimensional</span>
+              </div>
               <h1 className="display-xl hero-rise text-ink">
-                <RichText text={dict.hero.headlineLine1} />{" "}
-                <br />
-                <RichText text={dict.hero.headlineLine2} />
+                <span className="block"><RichText text={dict.hero.headlineLine1} /></span>
+                <span className="block">
+                  <span className="text-accent"><RichText text={dict.hero.headlineLine2} /></span>
+                  <span className="text-red">.</span>
+                </span>
               </h1>
 
               <p className="hero-rise mt-8 max-w-2xl text-lg font-semibold leading-relaxed text-ink sm:text-xl">
@@ -143,7 +163,7 @@ export default async function HomePage({
               </p>
 
               <div className="hero-rise mt-10 flex flex-wrap items-center gap-3 sm:gap-4">
-                <Link href={href("/contact")} className="btn-primary w-full sm:w-auto">
+                <Link href={href("/contact")} className="btn-primary w-full sm:w-auto !bg-red !text-white hover:!bg-accent hover:!text-accent-contrast">
                   {dict.hero.ctaPrimary}
                   <ArrowRightIcon size={16} />
                 </Link>
@@ -203,7 +223,7 @@ export default async function HomePage({
 
         {/* Structural fact ledger — real architecture counts, no invented metrics */}
         <div className="relative border-t border-hairline-strong bg-canvas">
-          <dl className="container-page grid grid-cols-2 lg:grid-cols-4">
+          <dl className="container-page grid grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
             {dict.hero.stats.map((s, i) => {
               const borders = [
                 "border-r border-b lg:border-b-0",
@@ -216,7 +236,7 @@ export default async function HomePage({
                   key={s.label}
                   className={`border-hairline py-6 pr-4 pl-4 first:pl-0 sm:py-8 sm:pl-6 sm:first:pl-0 ${borders}`}
                 >
-                  <dd className="stat-value text-ink">{s.value}</dd>
+                  <dd className="stat-value text-ink"><span className={i % 2 === 0 ? "text-accent" : "text-red"}>{s.value}</span></dd>
                   <dt className="mt-2 text-xs font-medium text-ink-muted sm:text-sm">
                     <RichText text={s.label} />
                   </dt>
@@ -226,6 +246,8 @@ export default async function HomePage({
           </dl>
         </div>
       </section>
+
+      <MarqueeBand items={locale === "si" ? ["ව්‍යවසාය මෘදුකාංග", "බුද්ධිමත් ස්වයංක්‍රීයකරණය", "ඩිජිටල් නිෂ්පාදන", "ආරක්ෂිත ඉංජිනේරු විද්‍යාව", "ක්ලවුඩ් යටිතල පහසුකම්", "දත්ත පද්ධති"] : ["Enterprise Software", "Intelligent Automation", "Digital Products", "Secure Engineering", "Cloud Infrastructure", "Data Systems"]} />
 
       {/* 2. VISION — Lumen editorial statement (mirrors Villa's light statement band) */}
       <section
@@ -325,6 +347,29 @@ export default async function HomePage({
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section data-surface="void" className="relative overflow-hidden border-y border-hairline bg-void py-28 text-ink sm:py-36">
+        <div className="absolute inset-0 opacity-40" aria-hidden="true">
+          <img src="/images/stock/10-layered-planes.svg" alt="" className="h-full w-full object-cover" loading="lazy" />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0a0a0a]/50 via-[#0a0a0a]/30 to-transparent" aria-hidden="true" />
+        <div className="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-red via-accent to-transparent" aria-hidden="true" />
+        <div className="container-page relative">
+          <p className="eyebrow hero-rise"><span className="text-red">BEYO.ND</span> / ENGINEERING DEPTH</p>
+          <h2 className="display-lg mt-6 max-w-4xl text-ink">
+            {locale==='si' ? (
+              <>සරල පෙනුමක් යටතේ <span className="text-accent">ගැඹුරු ඉංජිනේරු විද්‍යාවක්.</span></>
+            ) : (
+              <>Deep engineering beneath a <span className="text-accent">simple surface.</span></>
+            )}
+          </h2>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-muted">{locale==='si' ? 'සංකීර්ණ ව්‍යාපාරික ගැටළු පැහැදිලි, විශ්වාසදායක ඩිජිටල් පද්ධති බවට පරිවර්තනය කරන්න.' : 'Turn complex business problems into clear, reliable digital systems.'}</p>
+          <div className="mt-10 flex items-center gap-4">
+            <span className="h-px w-16 bg-red" aria-hidden="true" />
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-muted">Structure / Clarity / Scale</span>
           </div>
         </div>
       </section>
@@ -798,6 +843,59 @@ export default async function HomePage({
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section data-surface="void" className="border-y border-hairline bg-void py-14 text-ink sm:py-16">
+        <div className="container-page">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
+            {[
+              { n: 8, suffix: "", label: locale === "si" ? "ඉංජිනේරු අංශ" : "Engineering divisions" },
+              { n: 9, suffix: "", label: locale === "si" ? "ජීවන චක්‍ර අදියර" : "Lifecycle stages" },
+              { n: 4, suffix: "", label: locale === "si" ? "ප්‍රධාන විසඳුම්" : "Solution pathways" },
+              { n: 50, suffix: "+", label: locale === "si" ? "මූලික දෘශ්‍ය" : "Original visuals" },
+            ].map((s, i) => (
+              <div key={s.label} className="border-l border-hairline-strong pl-5" data-reveal="fade">
+                <p className={`font-mono text-4xl font-semibold ${i % 2 === 0 ? "text-accent" : "text-red"}`}><CountUp value={s.n} suffix={s.suffix} /></p>
+                <p className="mt-2 text-sm text-ink-muted">{s.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 8b. VISUAL GALLERY — editorial image band */}
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader
+            index="08 / VISUALS"
+            title={locale === "si" ? "දෘශ්‍ය පර්යාවලෝකනය" : "Visual Perspective"}
+            lead={locale === "si" ? "තාක්ෂණය, ව්‍යුහය සහ ඉංජිනේරු චින්තනය නිරූපණය කරන සාමාන්‍ය දෘශ්‍ය තේරීමක් (ගබඩා ඡායාරූප)." : "A curated selection of illustrative stock photographs representing technology, structure, and engineering work."}
+          />
+          <div className="mt-14">
+            <PhotoGrid photos={stockPhotos.slice(0, 12)} columns={3} />
+          </div>
+        </div>
+      </section>
+
+      <section data-surface="void" className="border-b border-hairline bg-void py-0 text-ink">
+        <div className="grid md:grid-cols-2">
+          <div className="relative min-h-[280px] border-b border-hairline md:min-h-[420px] md:border-b-0 md:border-r" data-reveal="fade">
+            <img src="/images/stock/01-dimensional-grid.svg" alt="Original dimensional grid visual" className="absolute inset-0 h-full w-full object-cover opacity-90" loading="lazy" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-6 sm:p-8">
+              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">BEYO.ND / Visual System</p>
+              <p className="mt-2 text-2xl font-semibold text-white">{locale==='si' ? 'මාන ගණිතයෙන් නිර්මාණය' : 'Designed in dimensions'}</p>
+            </div>
+          </div>
+          <div className="relative min-h-[280px] md:min-h-[420px]" data-reveal="fade">
+            <img src="/images/stock/05-orbital-system.svg" alt="Original orbital system visual" className="absolute inset-0 h-full w-full object-cover opacity-90" loading="lazy" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-6 sm:p-8">
+              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">BEYO.ND / Engineering</p>
+              <p className="mt-2 text-2xl font-semibold text-white">{locale==='si' ? 'ව්‍යුහය සහ පැහැදිලිකම' : 'Structure and clarity'}</p>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Breadcrumbs, CalloutBand, PageHero, SectionHeader, SectionIndex } from "@/components/page-primitives";
+import { PhotoGrid } from "@/components/photo-grid";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { RichText } from "@/components/rich-text";
 import { getDictionary } from "@/lib/i18n";
 import { localizeHref } from "@/lib/i18n/paths";
@@ -118,6 +120,13 @@ export default async function AboutPage({
             </div>
           </div>
           </div>
+        </div>
+      </section>
+
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader index="05 / VISUALS" title={locale === "si" ? "කාර්ය පරිසරය" : "Work & Environment"} lead={locale === "si" ? "තාක්ෂණික වැඩ සහ සහයෝගීතාව නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing technical work and collaboration."} />
+          <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(12, 18)} columns={3} /></div>
         </div>
       </section>
 

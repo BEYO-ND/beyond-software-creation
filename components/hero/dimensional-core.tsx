@@ -410,10 +410,10 @@ export function DimensionalCore({ copy }: { copy: HeroCoreCopy }) {
         style={{ touchAction: "pan-y" }}
       >
         {/* Corner registration marks */}
-        <span aria-hidden="true" className="pointer-events-none absolute left-3 top-3 h-4 w-4 border-l border-t border-white/30" />
-        <span aria-hidden="true" className="pointer-events-none absolute right-3 top-3 h-4 w-4 border-r border-t border-white/30" />
-        <span aria-hidden="true" className="pointer-events-none absolute bottom-3 left-3 h-4 w-4 border-b border-l border-white/30" />
-        <span aria-hidden="true" className="pointer-events-none absolute bottom-3 right-3 h-4 w-4 border-b border-r border-white/30" />
+        <span aria-hidden="true" className="anim-pulse-soft pointer-events-none absolute left-3 top-3 h-4 w-4 border-l border-t border-white/30" />
+        <span aria-hidden="true" className="anim-pulse-soft pointer-events-none absolute right-3 top-3 h-4 w-4 border-r border-t border-white/30" />
+        <span aria-hidden="true" className="anim-pulse-soft pointer-events-none absolute bottom-3 left-3 h-4 w-4 border-b border-l border-white/30" />
+        <span aria-hidden="true" className="anim-pulse-soft pointer-events-none absolute bottom-3 right-3 h-4 w-4 border-b border-r border-white/30" />
 
         {/* SSR static vector poster — always present underneath */}
         <svg

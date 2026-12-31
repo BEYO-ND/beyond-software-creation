@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs, CalloutBand, PageHero, SectionHeader } from "@/components/page-primitives";
+import { PhotoGrid } from "@/components/photo-grid";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { ProjectDiagram } from "@/components/project-diagram";
 import { RichText } from "@/components/rich-text";
 import { ArrowRightIcon } from "@/components/icons";
@@ -255,6 +257,13 @@ export default async function ProjectsPage({
             );
           })}
           </div>
+        </div>
+      </section>
+
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader index="05 / VISUALS" title={locale === "si" ? "ව්‍යාපෘති පරිසරය" : "Project Environment"} lead={locale === "si" ? "නිර්මාණ හා ඉංජිනේරු වැඩ නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing design and engineering work."} />
+          <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(28, 32)} columns={4} /></div>
         </div>
       </section>
 

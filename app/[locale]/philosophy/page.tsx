@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { PageHero, Breadcrumbs, CalloutBand, SectionHeader, SectionIndex } from "@/components/page-primitives";
+import { PhotoGrid } from "@/components/photo-grid";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { RichText } from "@/components/rich-text";
 import { getDictionary } from "@/lib/i18n";
 import { localizeHref } from "@/lib/i18n/paths";
@@ -123,6 +125,13 @@ export default async function PhilosophyPage({
             </div>
           </div>
           </div>
+        </div>
+      </section>
+
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader index="06 / VISUALS" title={locale === "si" ? "චින්තනයේ පසුබිම" : "Thinking in Context"} lead={locale === "si" ? "ව්‍යුහය, පරිමාණ සහ නවෝත්පාදනය නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing structure, scale, and innovation."} />
+          <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(42, 46)} columns={4} /></div>
         </div>
       </section>
 

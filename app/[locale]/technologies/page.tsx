@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Breadcrumbs, CalloutBand, PageHero, SectionHeader } from "@/components/page-primitives";
+import { PhotoGrid } from "@/components/photo-grid";
+import { stockPhotos } from "@/lib/data/stock-photos";
 import { TechStackExplorer } from "@/components/home/tech-stack-explorer";
 import { TechnologyMatrix } from "@/components/technology-matrix";
 import { RichText } from "@/components/rich-text";
@@ -108,6 +110,13 @@ export default async function TechnologiesPage({
               showRole
             />
           </div>
+        </div>
+      </section>
+
+      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+        <div className="container-page">
+          <SectionHeader index="04 / VISUALS" title={locale === "si" ? "තාක්ෂණ පරිසරය" : "Technology Landscape"} lead={locale === "si" ? "තාක්ෂණ පද්ධති සහ යටිතල නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing systems and infrastructure."} />
+          <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(24, 28)} columns={4} /></div>
         </div>
       </section>
 

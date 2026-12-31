@@ -219,7 +219,7 @@ export function LifecycleExplorer({
 
         {/* Active stage inspector */}
         <div className="lg:col-span-6">
-          <div className="border border-hairline bg-raised p-6 sm:p-8 lg:p-9">
+          <div key={activeSlug} className="border border-hairline bg-raised p-6 sm:p-8 lg:p-9 anim-fade-slide-up">
             <p className="eyebrow">
               {labels.stageLabel} · {String(active + 1).padStart(2, "0")} / 09
             </p>

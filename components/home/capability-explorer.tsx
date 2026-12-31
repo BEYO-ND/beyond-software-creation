@@ -101,10 +101,10 @@ export function CapabilityExplorer({
                   tabIndex={selected ? 0 : -1}
                   onClick={() => setActive(i)}
                   onKeyDown={(e) => onTabKeyDown(e, i)}
-                  className={`group flex min-h-14 w-full items-center justify-between border-b border-hairline px-3 py-3 text-left text-base transition-colors duration-150 ${
+                  className={`group flex min-h-14 w-full items-center justify-between border-b border-hairline px-3 py-3 text-left text-base transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset ${
                     selected
                       ? "border-l-2 border-l-accent bg-elevated pl-3 font-semibold text-accent"
-                      : "font-normal text-ink hover:bg-raised"
+                      : "border-l-2 border-l-transparent font-normal text-ink hover:border-l-accent/60 hover:bg-raised hover:pl-3"
                   }`}
                 >
                   <span>{plainText(capabilities[slug].shortLabel)}</span>

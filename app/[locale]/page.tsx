@@ -351,7 +351,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      <section data-surface="void" className="relative overflow-hidden border-y border-hairline bg-void py-28 text-ink sm:py-36">
+      <section data-surface="void" className="relative overflow-hidden border-b border-hairline bg-void py-24 text-ink sm:py-32">
         <div className="absolute inset-0 opacity-40" aria-hidden="true">
           <img src="/images/stock/10-layered-planes.svg" alt="" className="h-full w-full object-cover" loading="lazy" />
         </div>
@@ -847,7 +847,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      <section data-surface="void" className="border-y border-hairline bg-void py-14 text-ink sm:py-16">
+      <section data-surface="void" className="border-b border-hairline bg-void py-14 text-ink sm:py-16">
         <div className="container-page">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
             {[
@@ -866,7 +866,7 @@ export default async function HomePage({
       </section>
 
       {/* 8b. VISUAL GALLERY — editorial image band */}
-      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+      <section data-surface="lumen" className="border-b border-hairline bg-stone py-20 text-ink sm:py-28">
         <div className="container-page">
           <SectionHeader
             index="08 / VISUALS"

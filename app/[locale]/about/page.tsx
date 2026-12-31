@@ -123,7 +123,7 @@ export default async function AboutPage({
         </div>
       </section>
 
-      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+      <section data-surface="lumen" className="section-pad border-y border-hairline bg-stone text-ink">
         <div className="container-page">
           <SectionHeader index="05 / VISUALS" title={locale === "si" ? "කාර්ය පරිසරය" : "Work & Environment"} lead={locale === "si" ? "තාක්ෂණික වැඩ සහ සහයෝගීතාව නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing technical work and collaboration."} />
           <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(12, 18)} columns={3} /></div>

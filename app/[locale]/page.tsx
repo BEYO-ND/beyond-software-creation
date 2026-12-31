@@ -518,12 +518,12 @@ export default async function HomePage({
                   className="grid items-start gap-10 border-t border-hairline-strong pt-10 lg:grid-cols-12 lg:gap-12"
                 >
                   <div className={`lg:col-span-6 ${i % 2 === 1 ? "lg:order-2" : ""}`}>
-                    <div className="border border-hairline-strong bg-raised">
-                      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-hairline px-4 py-2.5 font-mono text-xs text-ink-muted">
+                    <div className="img-zoom border border-hairline-strong bg-raised">
+                      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-hairline px-4 py-3 font-mono text-xs text-ink-muted">
                         <span className="text-accent">{dict.common.figurePrefix} 0{i + 1}</span>
                         <span lang="en" dir="ltr">640 × 360 · SVG</span>
                       </div>
-                      <div className="p-3 sm:p-4">
+                      <div className="p-3 sm:p-5">
                         <ProjectDiagram
                           slug={slug}
                           label={`${meta.name} — ${plainText(p.categoryLabel)}`}

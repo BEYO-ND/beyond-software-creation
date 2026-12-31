@@ -80,10 +80,10 @@ export function SiteFooter({
             </dl>
           </div>
 
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
+          <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:col-span-7">
             <div>
               <h2 className="eyebrow mb-4">{nav.footerExploreTitle}</h2>
-              <ul className="space-y-1">
+              <ul className="space-y-1.5">
                 {explore.map((l) => (
                   <li key={l.path}>
                     <Link
@@ -98,7 +98,7 @@ export function SiteFooter({
             </div>
             <div>
               <h2 className="eyebrow mb-4">{nav.footerCompanyTitle}</h2>
-              <ul className="space-y-1">
+              <ul className="space-y-1.5">
                 {company.map((l) => (
                   <li key={l.path}>
                     <Link
@@ -113,7 +113,7 @@ export function SiteFooter({
             </div>
             <div className="col-span-2 sm:col-span-1">
               <h2 className="eyebrow mb-4">{nav.footerCapabilitiesTitle}</h2>
-              <ul className="space-y-1">
+              <ul className="space-y-1.5">
                 {divisionSlugs.slice(0, 6).map((slug) => (
                   <li key={slug}>
                     <Link

@@ -152,12 +152,14 @@ export function SiteFooter({
             </p>
             <p className="max-w-2xl leading-relaxed">{nav.footerHonestyNote}</p>
           </div>
-          <LanguageSwitcher
-            groupLabel={common.languageLabel}
-            englishLabel={common.englishShort}
-            sinhalaLabel={common.sinhalaFull}
-            compact
-          />
+          <div className="pt-1 md:pt-0">
+            <LanguageSwitcher
+              groupLabel={common.languageLabel}
+              englishLabel={common.englishShort}
+              sinhalaLabel={common.sinhalaFull}
+              compact
+            />
+          </div>
         </div>
       </div>
     </footer>

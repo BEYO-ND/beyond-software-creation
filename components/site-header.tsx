@@ -477,7 +477,7 @@ export function SiteHeader({
             </button>
           </div>
 
-          <div className="flex-1 px-6 py-5">
+          <div className="flex-1 px-6 py-6">
             <p id="mobile-menu-title" className="text-sm font-semibold text-ink">
               {common.mobileMenuTitle}
             </p>
@@ -495,7 +495,7 @@ export function SiteHeader({
                         href={href(l.path)}
                         aria-current={isExact(l.path) ? "page" : undefined}
                         onClick={requestNavigateFromDialog}
-                        className={`flex min-h-12 items-center justify-between text-base font-medium ${
+                        className={`flex min-h-[52px] items-center justify-between py-2 text-base font-medium ${
                           isExact(l.path) ? "text-accent" : "text-ink"
                         }`}
                       >

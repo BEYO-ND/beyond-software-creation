@@ -330,10 +330,10 @@ export function EnquiryForm({
           id={`${base}-summary`}
           tabIndex={-1}
           role="alert"
-          className="mt-5 border-l-4 border-danger bg-elevated p-5 text-ink"
+          className="mt-6 border-l-4 border-danger bg-elevated p-5 text-ink sm:p-6"
         >
           <p className="font-semibold text-danger">{dict.errorsSummaryTitle}</p>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm">
             {errorKeys.map((key) => (
               <li key={key}>
                 <a

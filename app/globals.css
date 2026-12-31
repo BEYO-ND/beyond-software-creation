@@ -262,8 +262,14 @@ body {
 }
 
 :not(:lang(si)) .display-xl {
-  font-size: clamp(2.85rem, 1rem + 6.2vw, 7.4rem);
+  font-size: clamp(2.6rem, 1rem + 6.8vw, 7.4rem);
   line-height: 0.94;
+}
+@media (max-width: 430px) {
+  :not(:lang(si)) .display-xl {
+    font-size: clamp(2.4rem, 0.9rem + 7vw, 3.4rem);
+    line-height: 0.96;
+  }
 }
 
 :not(:lang(si)) .display-page {

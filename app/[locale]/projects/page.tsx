@@ -260,7 +260,7 @@ export default async function ProjectsPage({
         </div>
       </section>
 
-      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+      <section data-surface="lumen" className="section-pad border-y border-hairline bg-stone text-ink">
         <div className="container-page">
           <SectionHeader index="05 / VISUALS" title={locale === "si" ? "ව්‍යාපෘති පරිසරය" : "Project Environment"} lead={locale === "si" ? "නිර්මාණ හා ඉංජිනේරු වැඩ නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing design and engineering work."} />
           <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(28, 32)} columns={4} /></div>

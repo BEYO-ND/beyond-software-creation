@@ -8,6 +8,7 @@ import {
 } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { ScrollProgress } from "@/components/scroll-progress";
+import { ScrollFrameBackground } from "@/components/scroll-frame-background";
 import { SiteHeader } from "@/components/site-header";
 import { RevealController } from "@/components/motion/reveal-controller";
 import { getSiteUrl } from "@/lib/config";
@@ -243,7 +244,7 @@ export default async function LocaleLayout({
           }))}
         />
 
-        <main id="main" tabIndex={-1} className="overflow-x-clip pt-[68px] xl:pt-[120px]" data-surface="void">
+        <main id="main" tabIndex={-1} className="relative z-10 overflow-x-clip pt-[68px] xl:pt-[120px]" data-surface="void">
           {/* No-JS navigation fallback — hidden immediately by html.js when JS runs */}
           <nav
             aria-label={dict.nav.noJsNavLabel}
@@ -299,6 +300,7 @@ export default async function LocaleLayout({
 
         <RevealController />
         <ScrollProgress />
+        <ScrollFrameBackground />
       </body>
     </html>
   );

@@ -69,7 +69,7 @@ export default async function IndustriesPage({
               <li key={slug}>
                 <a
                   href={`#industry-${slug}`}
-                  className="flex min-h-11 items-center gap-3 border-b border-hairline text-sm text-ink-muted hover:text-accent"
+                  className="flex min-h-12 items-center gap-3 border-b border-hairline py-1 text-sm text-ink-muted transition-colors hover:text-accent"
                 >
                   <span className="font-mono text-xs text-accent">
                     {String(i + 1).padStart(2, "0")}
@@ -93,7 +93,7 @@ export default async function IndustriesPage({
                 key={slug}
                 id={`industry-${slug}`}
                 data-reveal
-                className="grid scroll-mt-32 gap-6 border-t border-hairline py-10 last:border-b lg:grid-cols-12 lg:gap-10"
+                className="grid scroll-mt-32 gap-6 border-t border-hairline py-10 last:border-b sm:py-12 lg:grid-cols-12 lg:gap-10"
               >
                 <div className="lg:col-span-4">
                   <p className="font-mono text-xs text-accent">

@@ -43,10 +43,10 @@ export default async function ContactPage({
       </div>
       <PageHero eyebrow={c.eyebrow} title={c.title} intro={c.intro} compact />
 
-      <section data-surface="lumen" className="bg-canvas pb-24 pt-14 text-ink lg:pb-32 lg:pt-20">
+      <section data-surface="lumen" className="section-pad bg-canvas text-ink">
         <div className="container-page">
           <SectionIndex label="01" />
-          <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left column: what happens, honest delivery notice, verified details */}
           <div className="space-y-12 lg:col-span-5">
             <div data-reveal>

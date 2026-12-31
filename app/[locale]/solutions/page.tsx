@@ -176,7 +176,7 @@ export default async function SolutionsPage({
               </caption>
               <thead>
                 <tr className="border-b border-hairline">
-                  <th scope="col" className="py-3 pr-4 font-semibold text-ink">
+                  <th scope="col" className="py-4 pr-4 font-semibold text-ink">
                     {sp.matrixCapabilityHeader}
                   </th>
                   {solutionSlugs.map((ss) => (
@@ -219,7 +219,7 @@ export default async function SolutionsPage({
         </div>
       </section>
 
-      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+      <section data-surface="lumen" className="section-pad border-y border-hairline bg-stone text-ink">
         <div className="container-page">
           <SectionHeader index="05 / VISUALS" title={locale === "si" ? "විසඳුම් සන්දර්භ" : "Solution Context"} lead={locale === "si" ? "ව්‍යාපාරික සහ තාක්ෂණික සන්දර්භ නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing business and technology contexts."} />
           <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(18, 24)} columns={3} /></div>

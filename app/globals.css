@@ -988,7 +988,7 @@ html[data-motion="off"] .marquee-track { animation: none; }
 .img-reveal img { transition: transform 700ms cubic-bezier(.2,.7,.2,1), filter 700ms ease; }
 .img-reveal:hover img { transform: scale(1.04); filter: saturate(1.05); }
 
-[data-surface="lumen"] .bg-canvas, [data-surface="lumen"].bg-canvas { background-color: rgba(243,242,238,0.72) !important; }
-[data-surface="lumen"] .bg-stone, [data-surface="lumen"].bg-stone { background-color: rgba(232,231,226,0.70) !important; }
-[data-surface="lumen"] .bg-raised, [data-surface="lumen"].bg-raised { background-color: rgba(232,231,226,0.74) !important; }
+[data-surface="lumen"] .bg-canvas, [data-surface="lumen"].bg-canvas { background-color: rgba(243,242,238,0.88) !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+[data-surface="lumen"] .bg-stone, [data-surface="lumen"].bg-stone { background-color: rgba(240,238,233,0.86) !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+[data-surface="lumen"] .bg-raised, [data-surface="lumen"].bg-raised { background-color: rgba(232,231,226,0.88) !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .bg-stone { background-color: var(--surface-raised); }

@@ -847,7 +847,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      <section data-surface="void" className="border-b border-hairline bg-void py-14 text-ink sm:py-16">
+      <section data-surface="void" className="border-b border-hairline bg-void py-16 text-ink sm:py-20">
         <div className="container-page">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
             {[

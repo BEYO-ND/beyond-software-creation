@@ -145,8 +145,8 @@ export function SiteFooter({
           </ul>
         </div>
 
-        <div className="mt-10 flex flex-col justify-between gap-6 border-t border-hairline pt-8 text-xs text-ink-faint md:flex-row md:items-center">
-          <div className="space-y-2">
+        <div className="mt-10 flex flex-col justify-between gap-8 border-t border-hairline pt-8 text-xs text-ink-faint md:flex-row md:items-end">
+          <div className="space-y-3">
             <p>
               © {year} BEYO.ND — {nav.footerRights}
             </p>

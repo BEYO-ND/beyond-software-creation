@@ -23,19 +23,19 @@ export function TechnologyMatrix({
 }) {
   return (
     <div className="overflow-x-auto">
-      <table className="w-full border-collapse text-left text-sm">
+      <table className="w-full min-w-[640px] border-collapse text-left text-sm">
         <caption className="sr-only">{caption}</caption>
         <thead>
           <tr className="border-b border-hairline-strong">
-            <th scope="col" className="py-3 pr-6 font-semibold text-ink">
+            <th scope="col" className="py-4 pr-6 font-semibold text-ink">
               {layerHeader}
             </th>
             {showRole ? (
-              <th scope="col" className="py-3 pr-6 font-semibold text-ink">
+              <th scope="col" className="py-4 pr-6 font-semibold text-ink">
                 {roleHeader}
               </th>
             ) : null}
-            <th scope="col" className="py-3 font-semibold text-ink">
+            <th scope="col" className="py-4 font-semibold text-ink">
               {technologiesHeader}
             </th>
           </tr>
@@ -44,16 +44,16 @@ export function TechnologyMatrix({
           {technologyLayers.map((layer) => {
             const copy = layersCopy[layer.slug];
             return (
-              <tr key={layer.slug} className="border-b border-hairline align-top">
-                <th scope="row" className="py-4 pr-6 font-semibold text-ink">
+              <tr key={layer.slug} className="border-b border-hairline align-top transition-colors hover:bg-raised/40">
+                <th scope="row" className="py-5 pr-6 font-semibold text-ink">
                   {copy.name}
                 </th>
                 {showRole ? (
-                  <td className="py-4 pr-6 text-ink-muted">
+                  <td className="py-5 pr-6 leading-relaxed text-ink-muted">
                     <RichText text={copy.role} />
                   </td>
                 ) : null}
-                <td className="py-4 text-ink-muted">
+                <td className="py-5 text-ink-muted">
                   <ul className="flex flex-wrap gap-x-3 gap-y-1.5">
                     {layer.technologies.map((tech) => (
                       <li

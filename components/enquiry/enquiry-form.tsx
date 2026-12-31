@@ -352,7 +352,7 @@ export function EnquiryForm({
         </div>
       ) : null}
 
-      <div className="mt-6 grid gap-6 sm:grid-cols-2">
+      <div className="mt-8 grid gap-5 sm:grid-cols-2 sm:gap-6">
         {/* Name */}
         <div>
           <label htmlFor={fieldId("name")} className="mb-2 block text-sm font-semibold text-ink">

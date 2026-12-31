@@ -58,7 +58,7 @@ export default async function SolutionsPage({
 
       {/* 5 solution blueprints — full architectural specifications */}
       <section data-surface="lumen" className="section-pad bg-canvas text-ink">
-        <div className="container-page space-y-16">
+        <div className="container-page space-y-14 sm:space-y-16">
           {solutionSlugs.map((slug, i) => {
             const s = sp.items[slug];
             const caps = solutionCapabilityMap[slug];

@@ -394,10 +394,10 @@ export function SiteHeader({
                       href={href(path)}
                       aria-current={active ? "page" : undefined}
                       onClick={() => setMegaOpen(false)}
-                      className={`group flex min-h-12 items-center justify-between border-b border-hairline py-2.5 text-sm transition-colors duration-150 ${
+                      className={`group flex min-h-12 items-center justify-between border-b border-hairline py-3 text-sm transition-all duration-200 ${
                         active
                           ? "text-accent"
-                          : "text-ink hover:text-accent"
+                          : "text-ink hover:pl-1 hover:text-accent"
                       }`}
                     >
                       <span>{d.name}</span>
@@ -418,10 +418,10 @@ export function SiteHeader({
                       href={href(l.path)}
                       aria-current={isExact(l.path) ? "page" : undefined}
                       onClick={() => setMegaOpen(false)}
-                      className={`flex min-h-10 items-center text-sm transition-colors duration-150 ${
+                      className={`flex min-h-10 items-center text-sm transition-all duration-200 ${
                         isExact(l.path)
                           ? "text-accent"
-                          : "text-ink-muted hover:text-accent"
+                          : "text-ink-muted hover:translate-x-0.5 hover:text-accent"
                       }`}
                     >
                       {l.label}

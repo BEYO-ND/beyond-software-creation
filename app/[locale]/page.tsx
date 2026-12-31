@@ -125,9 +125,9 @@ export default async function HomePage({
         </div>
 
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" aria-hidden="true" />
-        <div className="container-page relative flex flex-1 flex-col justify-center pt-8 pb-0 lg:pt-12 xl:pt-14">
+        <div className="container-page relative flex flex-1 flex-col justify-center pt-6 pb-0 sm:pt-8 lg:pt-10 xl:pt-12">
           {/* Top meta row */}
-          <div className="hero-rise flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-5">
+          <div className="hero-rise flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-4 sm:pb-5">
             <p className="eyebrow">
               <span className="inline-block h-1.5 w-1.5 bg-red" aria-hidden="true" />
               <RichText text={dict.hero.eyebrow} />
@@ -141,7 +141,7 @@ export default async function HomePage({
             </a>
           </div>
 
-          <div className="grid items-center gap-12 pt-10 pb-14 lg:grid-cols-12 lg:gap-10 lg:pt-14 lg:pb-20 xl:pt-16">
+          <div className="grid items-center gap-10 pt-8 pb-10 sm:gap-12 sm:pt-10 sm:pb-14 lg:grid-cols-12 lg:gap-10 lg:pt-12 lg:pb-16 xl:pt-14">
             <div className="lg:col-span-7">
               <div className="hero-rise mb-6 flex items-center gap-4">
                 <span className="h-px w-14 bg-red" aria-hidden="true" />

@@ -113,7 +113,7 @@ export default async function TechnologiesPage({
         </div>
       </section>
 
-      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+      <section data-surface="lumen" className="section-pad border-y border-hairline bg-stone text-ink">
         <div className="container-page">
           <SectionHeader index="04 / VISUALS" title={locale === "si" ? "තාක්ෂණ පරිසරය" : "Technology Landscape"} lead={locale === "si" ? "තාක්ෂණ පද්ධති සහ යටිතල නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing systems and infrastructure."} />
           <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(24, 28)} columns={4} /></div>

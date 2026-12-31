@@ -45,13 +45,17 @@ export function ScrollFrameBackground() {
     };
 
     const preloadWindow = (center: number) => {
+      const small = typeof window !== "undefined" && window.innerWidth < 768;
+      const near = small ? 10 : 24;
+      const far = small ? 50 : 120;
+      const step = small ? 15 : 10;
       // prioritize near frames
-      for (let d = 0; d <= 24; d++) {
+      for (let d = 0; d <= near; d++) {
         load(center + d);
         load(center - d);
       }
       // sparse preload ahead/behind
-      for (let d = 40; d <= 120; d += 10) {
+      for (let d = near + 10; d <= far; d += step) {
         load(center + d);
         load(center - d);
       }

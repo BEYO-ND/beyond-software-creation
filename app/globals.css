@@ -1058,3 +1058,5 @@ a.card-dynamic, button.card-dynamic, .card-dynamic {
 @media (prefers-reduced-motion: reduce) {
   .card-dynamic, .card-dynamic:hover { transform:none !important; transition:none !important; }
 }
+
+.btn-primary, .btn-secondary { white-space: nowrap; }

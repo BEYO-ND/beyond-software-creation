@@ -267,7 +267,7 @@ export default async function HomePage({
             }}
           />
 
-          <div className="mt-16 border-t border-hairline-strong">
+          <div className="mt-16 border-t border-hairline-strong" data-reveal-stagger>
             {dict.home.vision.identities.map((idn, i) => (
               <div
                 key={idn.title}

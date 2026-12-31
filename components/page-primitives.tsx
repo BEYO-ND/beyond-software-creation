@@ -167,7 +167,7 @@ export function PageHero({
 
       <div
         className={`container-page relative ${
-          compact ? "pt-12 pb-12 lg:pt-16 lg:pb-16" : "pt-14 pb-14 lg:pt-20 lg:pb-20 xl:pt-24 xl:pb-24"
+          compact ? "pt-10 pb-10 sm:pt-12 sm:pb-12 lg:pt-16 lg:pb-16" : "pt-12 pb-12 sm:pt-14 sm:pb-14 lg:pt-20 lg:pb-20 xl:pt-24 xl:pb-24"
         }`}
       >
         <div className="flex flex-wrap items-center justify-between gap-4">
@@ -184,10 +184,10 @@ export function PageHero({
           </span>
         </div>
 
-        <h1 className="display-page mt-7 max-w-5xl text-ink">
+        <h1 className="display-page mt-6 max-w-5xl text-ink sm:mt-7">
           <RichText text={title} />
         </h1>
-        <p className="body-lead mt-7 max-w-3xl">
+        <p className="body-lead mt-6 max-w-3xl sm:mt-7">
           <RichText text={intro} />
         </p>
 

@@ -214,7 +214,7 @@ export function CapabilityExplorer({
                     aria-labelledby={`${baseId}-tab-${i}`}
                     tabIndex={0}
                     hidden={!selected}
-                    className="border border-hairline bg-raised p-6 sm:p-8"
+                    className="border border-hairline border-l-2 border-l-accent/60 bg-raised p-6 sm:p-8"
                   >
                     <p className="font-mono text-xs text-accent">
                       {copy.inspectorLabel} · {String(i + 1).padStart(2, "0")} / 09

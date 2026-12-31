@@ -131,7 +131,7 @@ export default async function EngineeringPage({
       </section>
 
       {/* Honest scope framing */}
-      <section data-surface="lumen" className="bg-canvas py-16 text-ink lg:py-20">
+      <section data-surface="lumen" className="section-pad bg-canvas text-ink">
         <div className="container-page grid gap-8 border-l-4 border-accent pl-6 lg:grid-cols-12 lg:pl-10">
           <div className="lg:col-span-4">
             <h2 className="display-md">{e.notTitle}</h2>
@@ -155,7 +155,7 @@ export default async function EngineeringPage({
         </div>
       </section>
 
-      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+      <section data-surface="lumen" className="section-pad border-y border-hairline bg-stone text-ink">
         <div className="container-page">
           <SectionHeader index="05 / VISUALS" title={locale === "si" ? "ඉංජිනේරු පරිසරය" : "Engineering Environment"} lead={locale === "si" ? "ඉංජිනේරු විද්‍යාව, යටිතල සහ නිෂ්පාදන වැඩ නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing engineering, infrastructure, and product work."} />
           <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(46, 50)} columns={4} /></div>

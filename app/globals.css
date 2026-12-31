@@ -1032,7 +1032,9 @@ html[data-motion="off"] .hero-title-accent::after { display:none; }
 .arrow-shift svg, .arrow-shift .arrow-icon { transition: transform 180ms ease; }
 .arrow-shift:hover svg, .arrow-shift:hover .arrow-icon { transform: translateX(4px); }
 @media (prefers-reduced-motion: reduce) {
-  .arrow-shift svg, .arrow-shift .arrow-icon { transition: none; }
+  .arrow-shift svg, .arrow-shift .arrow-icon { transition: none !important; }
+  .arrow-shift:hover svg, .arrow-shift:hover .arrow-icon { transform: none !important; }
+  .project-visual, .project-visual:hover { transform: none !important; transition: none !important; }
 }
 
 .project-visual { transition: transform 300ms ease, border-color 300ms ease; }

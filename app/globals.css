@@ -998,3 +998,20 @@ html[data-motion="off"] .marquee-track { animation: none; }
 [data-surface="lumen"] .bg-stone, [data-surface="lumen"].bg-stone { background-color: rgba(240,238,233,0.86) !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 [data-surface="lumen"] .bg-raised, [data-surface="lumen"].bg-raised { background-color: rgba(232,231,226,0.88) !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .bg-stone { background-color: var(--surface-raised); }
+
+/* subtle hero accent */
+.hero-title-accent { position: relative; }
+.hero-title-accent::after {
+  content:"";
+  position:absolute;
+  left:-2%; top:45%;
+  width: min(520px, 70%);
+  height: 38%;
+  background: radial-gradient(ellipse at center, rgba(255,90,61,0.16), transparent 70%);
+  pointer-events:none;
+  filter: blur(10px);
+}
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion="on"]) .hero-title-accent::after { display:none; }
+}
+html[data-motion="off"] .hero-title-accent::after { display:none; }

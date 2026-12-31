@@ -147,7 +147,7 @@ export default async function HomePage({
                 <span className="h-px w-14 bg-red" aria-hidden="true" />
                 <span className="font-mono text-[11px] uppercase tracking-[0.24em] text-ink-muted">BEYO.ND / N-Dimensional</span>
               </div>
-              <h1 className="display-xl hero-rise text-ink">
+              <h1 className="display-xl hero-rise hero-title-accent text-ink">
                 <span className="block"><RichText text={dict.hero.headlineLine1} /></span>
                 <span className="block">
                   <span className="text-accent"><RichText text={dict.hero.headlineLine2} /></span>

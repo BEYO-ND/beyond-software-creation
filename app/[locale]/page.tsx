@@ -162,12 +162,12 @@ export default async function HomePage({
                 <RichText text={dict.hero.description} />
               </p>
 
-              <div className="hero-rise mt-10 flex flex-wrap items-center gap-3 sm:gap-4">
-                <Link href={href("/contact")} className="btn-primary w-full sm:w-auto !bg-red !text-white hover:!bg-accent hover:!text-accent-contrast">
+              <div className="hero-rise mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+                <Link href={href("/contact")} className="btn-primary w-full justify-center sm:w-auto !bg-red !text-white hover:!bg-accent hover:!text-accent-contrast">
                   {dict.hero.ctaPrimary}
                   <ArrowRightIcon size={16} />
                 </Link>
-                <Link href={href("/engineering")} className="btn-secondary w-full sm:w-auto">
+                <Link href={href("/engineering")} className="btn-secondary w-full justify-center sm:w-auto">
                   {dict.hero.ctaSecondary}
                 </Link>
               </div>

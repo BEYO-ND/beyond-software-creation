@@ -442,7 +442,7 @@ export default async function HomePage({
                     </ul>
                     <Link
                       href={href(`/solutions#${slug}`)}
-                      className="btn-secondary mt-5 w-full sm:w-auto lg:w-auto"
+                      className="btn-secondary arrow-shift mt-5 w-full sm:w-auto lg:w-auto"
                     >
                       {dict.home.solutions.cta}
                       <ArrowRightIcon size={15} />

@@ -1024,3 +1024,9 @@ html[data-motion="off"] .hero-title-accent::after { display:none; }
   html:not([data-motion="off"]) [data-reveal-stagger] > .reveal-in:nth-child(5) { animation-delay: 320ms; }
   html:not([data-motion="off"]) [data-reveal-stagger] > .reveal-in:nth-child(6) { animation-delay: 400ms; }
 }
+
+.arrow-shift svg, .arrow-shift .arrow-icon { transition: transform 180ms ease; }
+.arrow-shift:hover svg, .arrow-shift:hover .arrow-icon { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) {
+  .arrow-shift svg, .arrow-shift .arrow-icon { transition: none; }
+}

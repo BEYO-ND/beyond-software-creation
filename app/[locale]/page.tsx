@@ -86,7 +86,7 @@ export default async function HomePage({
       {/* 1. SIGNATURE HERO — architectural drafting field + monumental type + FIG. 01 plate */}
       <section
         data-surface="void"
-        className="bg-blueprint grain-overlay relative flex min-h-[88svh] flex-col overflow-hidden bg-canvas text-ink"
+        className="bg-blueprint grain-overlay relative flex min-h-[calc(100svh-68px)] flex-col overflow-hidden bg-canvas text-ink xl:min-h-[calc(100svh-120px)]"
       >
         {/* Architectural drafting guides + original axonometric massing linework */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -125,7 +125,7 @@ export default async function HomePage({
         </div>
 
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" aria-hidden="true" />
-        <div className="container-page relative flex flex-1 flex-col justify-center pt-6 pb-0 sm:pt-8 lg:pt-10 xl:pt-12">
+        <div className="container-page relative flex flex-1 flex-col justify-center pt-5 pb-6 sm:pt-6 sm:pb-8 lg:pt-8 xl:pt-10">
           {/* Top meta row */}
           <div className="hero-rise flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-4 sm:pb-5">
             <p className="eyebrow">

@@ -104,7 +104,7 @@ export default async function HomePage({
           <div className="absolute inset-0 opacity-[0.18] mix-blend-screen">
             <img src="/images/stock/02-signal-network.svg" alt="" aria-hidden="true" className="h-full w-full object-cover" />
           </div>
-          <div className="absolute inset-y-0 right-0 hidden w-[45%] bg-gradient-to-l from-[#0d0d0c] via-[#0d0d0c]/70 to-transparent lg:block" />
+          <div className="absolute inset-y-0 right-0 hidden w-[45%] bg-gradient-to-l from-[#0a0a0a]/40 via-[#0a0a0a]/20 to-transparent lg:block" />
           <svg
             viewBox="0 0 900 900"
             className="absolute -right-24 top-8 hidden h-[780px] w-[780px] text-white lg:block"
@@ -124,7 +124,7 @@ export default async function HomePage({
           </svg>
         </div>
 
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/50 to-transparent pointer-events-none" aria-hidden="true" />
+        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" aria-hidden="true" />
         <div className="container-page relative flex flex-1 flex-col justify-center pt-8 pb-0 lg:pt-12 xl:pt-14">
           {/* Top meta row */}
           <div className="hero-rise flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-5">
@@ -355,7 +355,7 @@ export default async function HomePage({
         <div className="absolute inset-0 opacity-40" aria-hidden="true">
           <img src="/images/stock/10-layered-planes.svg" alt="" className="h-full w-full object-cover" loading="lazy" />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0d0d0c] via-[#0d0d0c]/75 to-[#0d0d0c]/20" aria-hidden="true" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0a0a0a]/50 via-[#0a0a0a]/30 to-transparent" aria-hidden="true" />
         <div className="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-red via-accent to-transparent" aria-hidden="true" />
         <div className="container-page relative">
           <p className="eyebrow hero-rise"><span className="text-red">BEYO.ND</span> / ENGINEERING DEPTH</p>
@@ -883,7 +883,7 @@ export default async function HomePage({
         <div className="grid md:grid-cols-2">
           <div className="relative min-h-[280px] border-b border-hairline md:min-h-[420px] md:border-b-0 md:border-r" data-reveal="fade">
             <img src="/images/stock/01-dimensional-grid.svg" alt="Original dimensional grid visual" className="absolute inset-0 h-full w-full object-cover opacity-90" loading="lazy" />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
             <div className="absolute bottom-0 left-0 p-6 sm:p-8">
               <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">BEYO.ND / Visual System</p>
               <p className="mt-2 text-2xl font-semibold text-white">{locale==='si' ? 'මාන ගණිතයෙන් නිර්මාණය' : 'Designed in dimensions'}</p>
@@ -891,7 +891,7 @@ export default async function HomePage({
           </div>
           <div className="relative min-h-[280px] md:min-h-[420px]" data-reveal="fade">
             <img src="/images/stock/05-orbital-system.svg" alt="Original orbital system visual" className="absolute inset-0 h-full w-full object-cover opacity-90" loading="lazy" />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
             <div className="absolute bottom-0 left-0 p-6 sm:p-8">
               <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">BEYO.ND / Engineering</p>
               <p className="mt-2 text-2xl font-semibold text-white">{locale==='si' ? 'ව්‍යුහය සහ පැහැදිලිකම' : 'Structure and clarity'}</p>

@@ -931,7 +931,7 @@ export default async function HomePage({
                 ))}
               </ul>
 
-              <p className="mt-8 text-sm leading-relaxed text-ink-faint">
+              <p className="mt-10 max-w-xl text-sm leading-7 text-ink-faint">
                 <RichText text={dict.home.contact.privacyNoteBefore} />{" "}
                 <Link href={href("/privacy")} className="link-inline">
                   {dict.home.contact.privacyLinkLabel}

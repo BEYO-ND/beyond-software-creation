@@ -873,7 +873,7 @@ export default async function HomePage({
             title={locale === "si" ? "දෘශ්‍ය පර්යාවලෝකනය" : "Visual Perspective"}
             lead={locale === "si" ? "තාක්ෂණය, ව්‍යුහය සහ ඉංජිනේරු චින්තනය නිරූපණය කරන සාමාන්‍ය දෘශ්‍ය තේරීමක් (ගබඩා ඡායාරූප)." : "A curated selection of illustrative stock photographs representing technology, structure, and engineering work."}
           />
-          <div className="mt-14">
+          <div className="mt-12 sm:mt-14">
             <PhotoGrid photos={stockPhotos.slice(0, 12)} columns={3} />
           </div>
         </div>

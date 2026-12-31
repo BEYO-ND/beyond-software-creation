@@ -1067,3 +1067,5 @@ a.card-dynamic, button.card-dynamic, .card-dynamic {
 
 [id] { scroll-margin-top: 96px; }
 @media (min-width: 1280px) { [id] { scroll-margin-top: 140px; } }
+
+.body-lead { line-height: 1.75; }

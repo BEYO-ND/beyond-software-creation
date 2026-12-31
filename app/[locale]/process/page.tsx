@@ -104,7 +104,7 @@ export default async function ProcessPage({
                   key={slug}
                   id={`stage-${slug}`}
                   data-reveal
-                  className="grid gap-6 border-b border-hairline py-10 lg:grid-cols-12"
+                  className="grid gap-6 border-b border-hairline py-10 sm:py-12 lg:grid-cols-12"
                 >
                   <div className="lg:col-span-4">
                     <p className="font-mono text-xs text-accent">
@@ -184,7 +184,7 @@ export default async function ProcessPage({
         </div>
       </section>
 
-      <section data-surface="lumen" className="border-y border-hairline bg-stone py-20 text-ink sm:py-28">
+      <section data-surface="lumen" className="section-pad border-y border-hairline bg-stone text-ink">
         <div className="container-page">
           <SectionHeader index="05 / VISUALS" title={locale === "si" ? "ක්‍රියාවලි සන්දර්භ" : "Process in Practice"} lead={locale === "si" ? "සැලසුම්, සහයෝගීතාව සහ බෙදාහැරීම නිරූපණය කරන සාමාන්‍ය ඡායාරූප." : "Illustrative stock photographs representing planning, collaboration, and delivery."} />
           <div className="mt-14"><PhotoGrid photos={stockPhotos.slice(36, 40)} columns={4} /></div>

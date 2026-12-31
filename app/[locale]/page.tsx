@@ -155,10 +155,10 @@ export default async function HomePage({
                 </span>
               </h1>
 
-              <p className="hero-rise mt-8 max-w-2xl text-lg font-semibold leading-relaxed text-ink sm:text-xl">
+              <p className="hero-rise mt-8 max-w-2xl text-lg font-semibold leading-relaxed text-ink sm:text-xl lg:max-w-3xl">
                 <RichText text={dict.hero.positioning} />
               </p>
-              <p className="body-lead hero-rise mt-4 max-w-2xl">
+              <p className="body-lead hero-rise mt-4 max-w-2xl lg:max-w-3xl">
                 <RichText text={dict.hero.description} />
               </p>
 

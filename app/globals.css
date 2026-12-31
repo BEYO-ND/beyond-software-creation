@@ -1064,3 +1064,6 @@ a.card-dynamic, button.card-dynamic, .card-dynamic {
 @media (max-width: 390px) {
   .container-page { padding-left: 1rem; padding-right: 1rem; }
 }
+
+[id] { scroll-margin-top: 96px; }
+@media (min-width: 1280px) { [id] { scroll-margin-top: 140px; } }

@@ -909,8 +909,8 @@ export default async function HomePage({
           />
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-5" data-reveal>
-              <h2 className="display-lg">{dict.home.contact.heading}</h2>
-              <p className="body-lead mt-5">
+              <h2 className="display-lg max-w-xl">{dict.home.contact.heading}</h2>
+              <p className="body-lead mt-5 max-w-xl">
                 <RichText text={dict.home.contact.lead} />
               </p>
 
@@ -921,7 +921,7 @@ export default async function HomePage({
                 {dict.home.contact.points.map((pt, i) => (
                   <li
                     key={i}
-                    className="flex gap-3 border-b border-hairline py-4 text-base leading-relaxed text-ink-muted"
+                    className="flex gap-3 border-b border-hairline py-4 text-base leading-relaxed text-ink-muted sm:py-5"
                   >
                     <span aria-hidden="true" className="text-accent">→</span>
                     <span>

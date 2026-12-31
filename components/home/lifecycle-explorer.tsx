@@ -203,10 +203,10 @@ export function LifecycleExplorer({
                   type="button"
                   aria-pressed={selected}
                   onClick={() => setActive(i)}
-                  className={`min-h-11 border px-2 py-2 text-left text-xs font-medium leading-snug transition-colors duration-150 ${
+                  className={`min-h-12 border px-3 py-2.5 text-left text-xs font-medium leading-snug transition-all duration-200 ${
                     selected
-                      ? "border-accent bg-accent text-accent-contrast"
-                      : "border-hairline bg-raised text-ink-muted hover:border-accent hover:text-ink"
+                      ? "border-accent bg-accent text-accent-contrast shadow-[inset_0_0_0_1px_var(--accent)]"
+                      : "border-hairline bg-raised text-ink-muted hover:border-accent/70 hover:bg-canvas hover:text-ink"
                   }`}
                 >
                   <span className="mr-1 font-mono opacity-80">{String(i + 1).padStart(2, "0")}</span>
@@ -219,7 +219,7 @@ export function LifecycleExplorer({
 
         {/* Active stage inspector */}
         <div className="lg:col-span-6">
-          <div className="border border-hairline bg-raised p-6 sm:p-9">
+          <div className="border border-hairline bg-raised p-6 sm:p-8 lg:p-9">
             <p className="eyebrow">
               {labels.stageLabel} · {String(active + 1).padStart(2, "0")} / 09
             </p>

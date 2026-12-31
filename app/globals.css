@@ -1030,3 +1030,7 @@ html[data-motion="off"] .hero-title-accent::after { display:none; }
 @media (prefers-reduced-motion: reduce) {
   .arrow-shift svg, .arrow-shift .arrow-icon { transition: none; }
 }
+
+.project-visual { transition: transform 300ms ease, border-color 300ms ease; }
+.project-visual:hover { transform: translateY(-2px); border-color: var(--accent); }
+.project-visual:hover svg { transition: transform 500ms ease; transform: scale(1.01); }

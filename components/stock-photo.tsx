@@ -40,7 +40,7 @@ export function StockPhoto({
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
       </div>
       {caption ? (
-        <figcaption className="mt-2 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-faint">
+        <figcaption className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-faint">
           {caption}
         </figcaption>
       ) : null}

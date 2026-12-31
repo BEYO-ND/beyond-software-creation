@@ -115,17 +115,17 @@ export function SectionHeader({
           meta={meta ? <RichText text={meta} /> : undefined}
         />
       ) : null}
-      <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
+      <div className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-8">
         <div className="lg:col-span-8" data-reveal>
           <HeadingTag className="display-lg">{typeof title === "string" ? <RichText text={title} /> : title}</HeadingTag>
           {lead ? (
-            <p className="body-lead mt-6 max-w-2xl">
+            <p className="body-lead mt-5 max-w-2xl sm:mt-6">
               {typeof lead === "string" ? <RichText text={lead} /> : lead}
             </p>
           ) : null}
         </div>
         {action ? (
-          <div className="flex lg:col-span-4 lg:justify-end" data-reveal>
+          <div className="flex pt-1 lg:col-span-4 lg:justify-end lg:pt-0" data-reveal>
             <Link href={action.href} className="btn-secondary w-full sm:w-auto lg:w-auto">
               <RichText text={action.label} />
               <ArrowRightIcon size={16} />

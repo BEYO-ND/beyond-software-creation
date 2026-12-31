@@ -27,7 +27,7 @@ export function TechnologyMatrix({
         <caption className="sr-only">{caption}</caption>
         <thead>
           <tr className="border-b border-hairline-strong">
-            <th scope="col" className="py-4 pr-6 font-semibold text-ink">
+            <th scope="col" className="sticky left-0 z-10 bg-[var(--surface-canvas)] py-4 pr-6 font-semibold text-ink">
               {layerHeader}
             </th>
             {showRole ? (
@@ -45,7 +45,7 @@ export function TechnologyMatrix({
             const copy = layersCopy[layer.slug];
             return (
               <tr key={layer.slug} className="border-b border-hairline align-top transition-colors hover:bg-raised/40">
-                <th scope="row" className="py-5 pr-6 font-semibold text-ink">
+                <th scope="row" className="sticky left-0 z-10 bg-[var(--surface-canvas)] py-5 pr-6 font-semibold text-ink">
                   {copy.name}
                 </th>
                 {showRole ? (

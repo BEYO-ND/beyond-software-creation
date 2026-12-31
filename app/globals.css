@@ -1050,3 +1050,11 @@ header a[aria-current="page"]::after {
   height:2px;
   background: var(--red);
 }
+
+/* consistent interactive card transitions */
+a.card-dynamic, button.card-dynamic, .card-dynamic {
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-dynamic, .card-dynamic:hover { transform:none !important; transition:none !important; }
+}

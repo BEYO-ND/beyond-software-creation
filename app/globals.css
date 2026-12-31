@@ -1038,3 +1038,13 @@ html[data-motion="off"] .hero-title-accent::after { display:none; }
 .project-visual { transition: transform 300ms ease, border-color 300ms ease; }
 .project-visual:hover { transform: translateY(-2px); border-color: var(--accent); }
 .project-visual:hover svg { transition: transform 500ms ease; transform: scale(1.01); }
+
+/* active nav polish */
+header a[aria-current="page"] { position: relative; }
+header a[aria-current="page"]::after {
+  content:"";
+  position:absolute;
+  left:0; right:0; bottom:-2px;
+  height:2px;
+  background: var(--red);
+}

@@ -396,7 +396,7 @@ export default async function HomePage({
                   key={slug}
                   id={slug}
                   data-reveal
-                  className="grid gap-6 border-b border-hairline py-10 transition-colors duration-150 hover:bg-raised lg:grid-cols-12 lg:items-start lg:gap-8 lg:py-12"
+                  className="group grid gap-6 border-b border-hairline border-l-2 border-l-transparent py-10 pl-0 transition-all duration-200 hover:border-l-red hover:bg-raised/70 lg:grid-cols-12 lg:items-start lg:gap-8 lg:py-12 lg:pl-4"
                 >
                   <div className="lg:col-span-4">
                     <p

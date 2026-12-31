@@ -1060,3 +1060,7 @@ a.card-dynamic, button.card-dynamic, .card-dynamic {
 }
 
 .btn-primary, .btn-secondary { white-space: nowrap; }
+
+@media (max-width: 390px) {
+  .container-page { padding-left: 1rem; padding-right: 1rem; }
+}

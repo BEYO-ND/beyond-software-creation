@@ -234,7 +234,7 @@ export default async function HomePage({
               return (
                 <div
                   key={s.label}
-                  className={`border-hairline py-6 pr-4 pl-4 first:pl-0 sm:py-8 sm:pl-6 sm:first:pl-0 ${borders}`}
+                  className={`border-hairline py-6 pr-4 pl-4 first:pl-0 sm:py-8 sm:pr-6 sm:pl-6 sm:first:pl-0 ${borders}`}
                 >
                   <dd className="stat-value text-ink"><span className={i % 2 === 0 ? "text-accent" : "text-red"}>{s.value}</span></dd>
                   <dt className="mt-2 text-xs font-medium text-ink-muted sm:text-sm">

@@ -700,7 +700,7 @@ export default async function HomePage({
                     <div className="mt-auto pt-6">
                       <Link
                         href={href(`/projects/${slug}`)}
-                        className="btn-secondary w-full sm:w-auto"
+                        className="btn-secondary arrow-shift w-full sm:w-auto"
                       >
                         {dict.common.viewCaseStudy}
                         <ArrowRightIcon size={15} />

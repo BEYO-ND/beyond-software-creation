@@ -282,21 +282,23 @@ export default async function LocaleLayout({
           {children}
         </main>
 
-        <SiteFooter
-          locale={locale}
-          nav={dict.nav}
-          common={{
-            languageLabel: dict.common.languageLabel,
-            englishShort: dict.common.englishShort,
-            sinhalaFull: dict.common.sinhalaFull,
-            marketsLabel: dict.common.marketsLabel,
-            marketsValue: dict.common.marketsValue,
-            divisionsLabel: dict.common.divisionsLabel,
-            divisionsValue: dict.common.divisionsValue,
-          }}
-          capabilities={capabilities}
-          divisions={divisionNames}
-        />
+        <div className="relative z-10">
+          <SiteFooter
+            locale={locale}
+            nav={dict.nav}
+            common={{
+              languageLabel: dict.common.languageLabel,
+              englishShort: dict.common.englishShort,
+              sinhalaFull: dict.common.sinhalaFull,
+              marketsLabel: dict.common.marketsLabel,
+              marketsValue: dict.common.marketsValue,
+              divisionsLabel: dict.common.divisionsLabel,
+              divisionsValue: dict.common.divisionsValue,
+            }}
+            capabilities={capabilities}
+            divisions={divisionNames}
+          />
+        </div>
 
         <RevealController />
         <ScrollProgress />

@@ -54,7 +54,7 @@ export function SiteFooter({
   return (
     <footer
       data-surface="void"
-      className="border-t border-hairline bg-canvas text-ink"
+      className="border-t border-hairline bg-[#0a0a0a] text-ink"
     >
       <div className="container-page py-16 xl:py-20">
         <div className="grid gap-12 lg:grid-cols-12">

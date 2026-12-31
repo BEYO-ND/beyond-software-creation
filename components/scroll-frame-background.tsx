@@ -159,7 +159,7 @@ export function ScrollFrameBackground() {
   return (
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#0a0a0a]">
       <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
-      <div className="absolute inset-0 bg-[#0a0a0a]/55" />
+      <div className="absolute inset-0 bg-[#0a0a0a]/70" />
     </div>
   );
 }

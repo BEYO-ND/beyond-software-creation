@@ -272,7 +272,7 @@ export default async function HomePage({
               <div
                 key={idn.title}
                 data-reveal
-                className="grid gap-3 border-b border-hairline py-7 sm:grid-cols-12 sm:items-baseline sm:gap-6"
+                className="grid gap-3 border-b border-hairline py-8 sm:grid-cols-12 sm:items-baseline sm:gap-6 sm:py-9"
               >
                 <p className="font-mono text-xs font-medium text-accent sm:col-span-2" lang="en">
                   {String(i + 1).padStart(2, "0")}

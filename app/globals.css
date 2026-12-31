@@ -26,9 +26,9 @@
 
 :root,
 [data-surface="void"] {
-  --surface-canvas: #0d0d0c;
-  --surface-raised: #141413;
-  --surface-elevated: #1c1c1a;
+  --surface-canvas: rgba(10, 10, 10, 0.38);
+  --surface-raised: rgba(20, 20, 20, 0.48);
+  --surface-elevated: rgba(26, 26, 26, 0.56);
   --text-primary: #f4f3ef;
   --text-secondary: #c8c6bf;
   --text-tertiary: #9c9a92;

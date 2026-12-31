@@ -54,7 +54,7 @@ export default async function PrivacyPage({
       </section>
 
       <section data-surface="lumen" className="bg-canvas pb-24 pt-16 text-ink">
-        <div className="container-page max-w-4xl space-y-10">
+        <div className="container-page max-w-4xl space-y-12">
           {p.sections.map((s, i) => (
             <article
               key={i}
